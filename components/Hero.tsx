@@ -8,7 +8,7 @@ import { SiAmazonaws } from "react-icons/si";
 
 const Hero = () => {
   return (
-    <div className="pb-20 pt-32 relative">
+    <div className="pb-16 pt-8 sm:pt-20 relative" id="about">
       <div>
         <Spotlight
           className="-top-40 -left-10 md:-left-32 md:-top-20 h-screen"
@@ -25,9 +25,9 @@ const Hero = () => {
         <div className="absolute pointer-events-none inset-0 flex items-center justify-center dark:bg-black-100 bg-white [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
       </div>
 
-      <div className="flex justify-center relative my-12 z-10">
+      <div className="flex justify-center relative mt-4 sm:mt-6 mb-12 z-10">
         <div className="max-w-[89vw] md:max-w-3xl lg:max-w-[70vw] flex flex-col items-center justify-center text-center">
-          
+
           {/* AWS Certification Ribbon */}
           <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-amber-500/40 bg-amber-500/10 backdrop-blur-md mb-6 hover:border-amber-400 transition-all cursor-pointer">
             <SiAmazonaws className="text-xl text-[#FF9900]" />
@@ -51,8 +51,8 @@ const Hero = () => {
           </p>
 
           {/* Action Buttons */}
-          <div className="flex flex-wrap items-center justify-center gap-4">
-            <a href="#projects">
+          <div className="flex flex-wrap items-center justify-center gap-4 mt-2">
+            <a href="#projects" className="inline-flex">
               <MagicButton
                 title="Explore Cloud Projects"
                 icon={<FaLocationArrow />}
@@ -63,7 +63,7 @@ const Hero = () => {
               href="/resume.html"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-12 animate-shimmer items-center justify-center rounded-lg border border-slate-700 bg-[linear-gradient(110deg,#000103,45%,#1e2640,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-200 transition-colors hover:text-white hover:border-slate-500 text-sm gap-2"
+              className="inline-flex h-12 items-center justify-center rounded-lg border border-slate-700 bg-[linear-gradient(110deg,#000103,45%,#1e2640,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-200 transition-colors hover:text-white hover:border-slate-500 text-sm gap-2 shadow-sm"
             >
               <FaFileAlt className="text-purple" />
               <span>DevOps Resume</span>
@@ -78,22 +78,22 @@ const Hero = () => {
           </div>
 
           {/* Quick Metrics Bar */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 mt-14 pt-8 border-t border-white/[0.1] w-full max-w-3xl">
-            <div className="flex flex-col items-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-white">AWS SAA</span>
-              <span className="text-xs text-neutral-400 mt-1 uppercase tracking-wider">Certified Architect</span>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 mt-14 pt-8 border-t border-white/[0.1] w-full max-w-4xl">
+            <div className="flex flex-col items-center justify-center text-center">
+              <span className="text-2xl md:text-3xl font-extrabold text-white whitespace-nowrap">AWS SAA</span>
+              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Certified Architect</span>
             </div>
-            <div className="flex flex-col items-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-purple">1+ Years</span>
-              <span className="text-xs text-neutral-400 mt-1 uppercase tracking-wider">Production Exp.</span>
+            <div className="flex flex-col items-center justify-center text-center">
+              <span className="text-2xl md:text-3xl font-extrabold text-purple whitespace-nowrap">1+ Years</span>
+              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Production Exp.</span>
             </div>
-            <div className="flex flex-col items-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-white">4 Enterprise</span>
-              <span className="text-xs text-neutral-400 mt-1 uppercase tracking-wider">Cloud Projects</span>
+            <div className="flex flex-col items-center justify-center text-center">
+              <span className="text-2xl md:text-3xl font-extrabold text-white whitespace-nowrap">4+</span>
+              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Cloud Projects</span>
             </div>
-            <div className="flex flex-col items-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-emerald-400">99.99%</span>
-              <span className="text-xs text-neutral-400 mt-1 uppercase tracking-wider">Reliability Mindset</span>
+            <div className="flex flex-col items-center justify-center text-center">
+              <span className="text-2xl md:text-3xl font-extrabold text-emerald-400 whitespace-nowrap">99.99%</span>
+              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Reliability Mindset</span>
             </div>
           </div>
 

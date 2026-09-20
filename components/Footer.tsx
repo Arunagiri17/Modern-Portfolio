@@ -32,7 +32,7 @@ const Footer = () => {
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-4 mt-2">
-          <a href="mailto:arunagiri1706@gmail.com">
+          <a href="mailto:arunagiri1706@gmail.com" className="inline-flex">
             <MagicButton
               title="Let's Connect"
               icon={<FaLocationArrow />}
