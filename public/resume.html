@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arunagiri K - DevOps & Cloud Engineer Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap');
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #111;
+      background: #f4f6f8;
+      line-height: 1.35;
+      font-size: 11.5px;
+    }
+
+    .toolbar {
+      max-width: 850px;
+      margin: 20px auto 10px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: #111827;
+      color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .toolbar a, .toolbar button {
+      background: #8b5cf6;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 13px;
+      transition: background 0.2s;
+    }
+
+    .toolbar a:hover, .toolbar button:hover {
+      background: #7c3aed;
+    }
+
+    .resume-container {
+      max-width: 850px;
+      margin: 0 auto 30px auto;
+      background: #fff;
+      padding: 36px 42px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      min-height: 1100px;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    .name {
+      font-family: 'Merriweather', Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+      color: #0f172a;
+    }
+
+    .contact-info {
+      font-size: 11.5px;
+      color: #334155;
+      margin-bottom: 12px;
+    }
+
+    .divider {
+      border: 0;
+      height: 1px;
+      background: #94a3b8;
+      margin-bottom: 16px;
+    }
+
+    /* Layout */
+    .content-grid {
+      display: grid;
+      grid-template-columns: 31% 69%;
+      gap: 24px;
+    }
+
+    /* Headings */
+    h2.section-title {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #0f172a;
+      margin-bottom: 6px;
+      margin-top: 10px;
+    }
+
+    .left-col h2.section-title:first-child,
+    .right-col h2.section-title:first-child {
+      margin-top: 0;
+    }
+
+    /* Left Column Details */
+    .edu-block {
+      margin-bottom: 10px;
+    }
+
+    .edu-name {
+      font-weight: 700;
+      font-size: 11.5px;
+      color: #0f172a;
+    }
+
+    .edu-detail {
+      font-size: 11px;
+      color: #334155;
+    }
+
+    .links-block a {
+      color: #0284c7;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+      margin-right: 8px;
+      margin-bottom: 3px;
+    }
+
+    .links-block a:hover {
+      text-decoration: underline;
+    }
+
+    .skill-cat {
+      margin-bottom: 8px;
+    }
+
+    .skill-title {
+      font-weight: 700;
+      font-size: 11px;
+      color: #0f172a;
+      margin-bottom: 1px;
+    }
+
+    .skill-list {
+      font-size: 10.5px;
+      color: #334155;
+      line-height: 1.35;
+      font-family: inherit;
+    }
+
+    .cert-badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+      padding: 3px 6px;
+      border-radius: 4px;
+      font-size: 10px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    /* Right Column Details */
+    .exp-item {
+      margin-bottom: 12px;
+    }
+
+    .item-header {
+      font-size: 11.5px;
+      margin-bottom: 3px;
+    }
+
+    .item-title {
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .item-company {
+      font-weight: 700;
+    }
+
+    .item-meta {
+      font-size: 10.5px;
+      color: #475569;
+      margin-bottom: 4px;
+    }
+
+    .bullets {
+      list-style-type: disc;
+      padding-left: 14px;
+      margin-top: 3px;
+    }
+
+    .bullets li {
+      font-size: 11px;
+      color: #1e293b;
+      margin-bottom: 3.5px;
+      line-height: 1.35;
+      text-align: justify;
+    }
+
+    .bullets li strong {
+      color: #0f172a;
+    }
+
+    .project-tech {
+      font-size: 10.5px;
+      color: #475569;
+      font-weight: 600;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        color: #000;
+        font-size: 10.5px;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .resume-container {
+        padding: 10px 20px;
+        box-shadow: none;
+        max-width: 100%;
+        margin: 0;
+      }
+      .divider {
+        background: #64748b;
+      }
+      @page {
+        margin: 0.5cm;
+        size: A4 portrait;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <div>
+      <strong>Arunagiri K</strong> &mdash; DevOps &amp; Cloud Engineer Resume
+    </div>
+    <div style="display:flex; gap:10px;">
+      <a href="/" style="background:#374151;">&larr; Back to Portfolio</a>
+      <button onclick="window.print()">🖨️ Print / Save to PDF</button>
+    </div>
+  </div>
+
+  <div class="resume-container">
+    <div class="header">
+      <h1 class="name">Arunagiri K</h1>
+      <div class="contact-info">
+        arunagiri1706@gmail.com &nbsp;|&nbsp; 9843917391 &nbsp;|&nbsp; Tirupur, Tamilnadu
+      </div>
+      <hr class="divider">
+    </div>
+
+    <div class="content-grid">
+      <!-- LEFT COLUMN -->
+      <div class="left-col">
+        <h2 class="section-title">CERTIFICATION</h2>
+        <div class="edu-block">
+          <div class="cert-badge">AWS SAA-C03</div>
+          <div class="edu-name">AWS Certified Solutions Architect &ndash; Associate</div>
+          <div class="edu-detail">Amazon Web Services (2024)</div>
+        </div>
+
+        <h2 class="section-title">EDUCATION</h2>
+        <div class="edu-block">
+          <div class="edu-name">KPR Institute of Engineering and Technology</div>
+          <div class="edu-detail">Bachelor’s in Biomedical GPA-8.1</div>
+          <div class="edu-detail">Apr 2024 | Coimbatore, Tamilnadu</div>
+        </div>
+        <div class="edu-block">
+          <div class="edu-name">Vidhya Vikashni Matriculation Higher Secondary School</div>
+          <div class="edu-detail">Class XII Percentage-81%</div>
+        </div>
+
+        <h2 class="section-title">LINKS</h2>
+        <div class="links-block">
+          <div><a href="https://github.com/Arunagiri17" target="_blank">Portfolio 🔗</a></div>
+          <div><a href="https://www.linkedin.com/in/arunagiri17/" target="_blank">LinkedIn 🔗</a></div>
+          <div><a href="https://github.com/Arunagiri17" target="_blank">Github 🔗</a></div>
+        </div>
+
+        <h2 class="section-title">SKILLS</h2>
+        <div class="skill-cat">
+          <div class="skill-title">Cloud Platforms</div>
+          <div class="skill-list">AWS (VPC, EKS, ECS, EC2, S3, RDS, IAM, ROUTE 53, LAMBDA, CLOUDWATCH)</div>
+        </div>
+        <div class="skill-cat">
+          <div class="skill-title">IaC &amp; Orchestration</div>
+          <div class="skill-list">TERRAFORM | DOCKER | KUBERNETES | HELM | ARGOCD</div>
+        </div>
+        <div class="skill-cat">
+          <div class="skill-title">CI/CD &amp; DevSecOps</div>
+          <div class="skill-list">GITHUB ACTIONS | JENKINS | TRIVY | SONARQUBE</div>
+        </div>
+        <div class="skill-cat">
+          <div class="skill-title">Observability &amp; SRE</div>
+          <div class="skill-list">PROMETHEUS | GRAFANA | LOKI | ALERTMANAGER</div>
+        </div>
+        <div class="skill-cat">
+          <div class="skill-title">Scripting &amp; Full Stack</div>
+          <div class="skill-list">PYTHON (FASTAPI) | BASH / LINUX | TYPESCRIPT | REACT | NEXT.JS | MYSQL</div>
+        </div>
+
+        <h2 class="section-title">COURSEWORK</h2>
+        <div class="edu-detail">AWS Solutions Architecture</div>
+        <div class="edu-detail">Data Structures and Algorithms</div>
+        <div class="edu-detail">Object Oriented Programming</div>
+        <div class="edu-detail">Database Management System</div>
+        <div class="edu-detail">Linux Systems Administration</div>
+
+        <h2 class="section-title">INTERESTS</h2>
+        <div class="edu-detail">Cloud Architecture | Automation | Volleyball</div>
+
+        <h2 class="section-title">LANGUAGES</h2>
+        <div class="edu-detail">English | Tamil</div>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="right-col">
+        <h2 class="section-title">EXPERIENCE</h2>
+
+        <div class="exp-item">
+          <div class="item-header">
+            <span class="item-company">U2 Breakthrough Technology</span> | <span class="item-title">Full Stack &amp; Cloud Developer</span>
+          </div>
+          <div class="item-meta">Apr 2024 &ndash; Present | Coimbatore, Tamilnadu</div>
+          <ul class="bullets">
+            <li>Created and optimized production web applications with <strong>React</strong> and <strong>Next.js</strong>, focusing on performance efficiency and cloud integration on AWS.</li>
+            <li>Dockerized microservices using multi-stage builds, reducing image sizes by 40% and cutting deployment rollouts by 50% via automated <strong>GitHub Actions CI/CD</strong> pipelines.</li>
+            <li>Resolved complex technical issues through debugging and troubleshooting, optimizing application stability, server latency, and production reliability.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="item-header">
+            <span class="item-company">Seyyone Software Solutions</span> | <span class="item-title">Full Stack Developer</span>
+          </div>
+          <div class="item-meta">Oct 2023 &ndash; Mar 2024 | Coimbatore, Tamilnadu</div>
+          <ul class="bullets">
+            <li>Developed and maintained web applications using Angular and React, ensuring responsive design and optimal user experience.</li>
+            <li>Architected backend services and server-side logic with <strong>Python (FastAPI)</strong>, driving API development and integration, resulting in a <strong>30% improvement in system efficiency</strong> and reducing error rates by 15%.</li>
+            <li>Designed and managed databases in <strong>MySQL</strong>, optimizing queries, creating indexes, and ensuring data integrity and security.</li>
+          </ul>
+        </div>
+
+        <h2 class="section-title">PROJECTS</h2>
+
+        <div class="exp-item">
+          <div class="item-header">
+            <span class="item-title">Multi-Region AWS EKS Cluster 🔗</span> : <span class="project-tech">Terraform | Kubernetes | ArgoCD | Helm</span>
+          </div>
+          <ul class="bullets">
+            <li>Provisioned a highly available, multi-AZ Kubernetes cluster on AWS using modular <strong>Terraform</strong> with S3 remote state and DynamoDB locks.</li>
+            <li>Configured <strong>ArgoCD</strong> GitOps continuous delivery, AWS ALB Ingress Controller, external-dns, and IRSA (IAM Roles for Service Accounts) for zero-trust security.</li>
+            <li>Reduced compute expenses by 45% using Spot instance auto-scaling worker nodes while ensuring 99.99% service availability.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="item-header">
+            <span class="item-title">Enterprise DevSecOps Pipeline 🔗</span> : <span class="project-tech">GitHub Actions | Trivy | SonarQube | AWS ECS</span>
+          </div>
+          <ul class="bullets">
+            <li>Architected an automated zero-trust CI/CD pipeline integrating <strong>SonarQube SAST</strong> and <strong>Trivy</strong> container vulnerability scans to block critical CVEs prior to registry upload.</li>
+            <li>Automated blue/green rolling deployments to serverless <strong>AWS ECS Fargate</strong> via AWS CodeDeploy, achieving zero-downtime releases and cutting deployment duration from 14 to 3.5 minutes.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="item-header">
+            <span class="item-title">Microservices Observability Suite 🔗</span> : <span class="project-tech">Prometheus | Grafana | Loki | Python</span>
+          </div>
+          <ul class="bullets">
+            <li>Implemented a centralized cloud monitoring platform tracking the <strong>4 Golden Signals of SRE</strong> across distributed microservices.</li>
+            <li>Instrumented FastAPI APIs with Prometheus metrics exporters and configured custom Grafana dashboards for latency, CPU/memory saturation, and 5xx error budgets.</li>
+            <li>Built proactive <strong>Alertmanager</strong> alert rules routing critical incident notifications to Slack, reducing MTTR to &lt; 2 minutes.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="item-header">
+            <span class="item-title">Serverless Event-Driven Platform &amp; DR 🔗</span> : <span class="project-tech">AWS Lambda | EventBridge | SQS | DynamoDB</span>
+          </div>
+          <ul class="bullets">
+            <li>Designed a decoupled event-driven data pipeline on AWS utilizing API Gateway, Lambda, EventBridge, and SQS FIFO dead-letter queues.</li>
+            <li>Automated cross-region disaster recovery replication with KMS envelope encryption, validating RPO &lt; 5 minutes and RTO &lt; 15 minutes.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
