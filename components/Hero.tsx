@@ -59,7 +59,7 @@ const Hero = () => {
                 position="right"
               />
             </a>
-            <a
+            {/* <a
               href="/resume.html"
               target="_blank"
               rel="noopener noreferrer"
@@ -67,7 +67,7 @@ const Hero = () => {
             >
               <FaFileAlt className="text-purple" />
               <span>DevOps Resume</span>
-            </a>
+            </a> */}
             <a
               href="#certification"
               className="inline-flex h-12 items-center justify-center rounded-lg border border-white/[0.15] bg-black/40 px-5 font-medium text-slate-300 transition-colors hover:text-white hover:border-amber-400/50 text-sm gap-2"

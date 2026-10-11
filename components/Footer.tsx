@@ -39,7 +39,7 @@ const Footer = () => {
               position="right"
             />
           </a>
-          <a
+          {/* <a
             href="/resume.html"
             target="_blank"
             rel="noopener noreferrer"
@@ -47,7 +47,7 @@ const Footer = () => {
           >
             <FaFileAlt className="text-purple" />
             <span>View DevOps Resume</span>
-          </a>
+          </a> */}
         </div>
       </div>
 

@@ -1,0 +1,103 @@
+name: Deploy Portfolio to Production
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      force_rebuild:
+        description: 'Force clean Docker build without cache'
+        required: false
+        type: boolean
+        default: false
+
+concurrency:
+  group: production-deployment
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy to Self-Hosted Ubuntu Server
+    runs-on: self-hosted
+
+    steps:
+      - name: 📥 Check out repository code
+        uses: actions/checkout@v4
+
+      - name: 🔍 Verify Docker & Host Environment
+        run: |
+          echo "=== Host System Info ==="
+          uname -a
+          whoami
+          echo "=== Docker Version ==="
+          docker --version
+          docker compose version
+          echo "=== Disk Space Before Deploy ==="
+          df -h /
+
+      - name: 🚀 Build and Deploy Containers
+        run: |
+          echo "Starting Docker Compose deployment..."
+          if [ "${{ inputs.force_rebuild }}" = "true" ]; then
+            echo "Force rebuilding with --no-cache..."
+            docker compose build --no-cache
+          fi
+          docker compose up -d --build --remove-orphans
+
+      - name: 🩺 Container Health Check
+        run: |
+          echo "Waiting for services to become healthy..."
+          MAX_RETRIES=15
+          RETRY_COUNT=0
+          
+          while [ $RETRY_COUNT -lt $MAX_RETRIES ]; do
+            STATUS=$(docker inspect --format='{{json .State.Health.Status}}' portfolio-app 2>/dev/null || echo "\"starting\"")
+            echo "Attempt $((RETRY_COUNT+1))/$MAX_RETRIES - App health status: $STATUS"
+            
+            if [ "$STATUS" = "\"healthy\"" ]; then
+              echo "✅ Portfolio app is healthy and running!"
+              break
+            fi
+            
+            RETRY_COUNT=$((RETRY_COUNT+1))
+            sleep 4
+          done
+
+          if [ $RETRY_COUNT -eq $MAX_RETRIES ]; then
+            echo "❌ Health check timed out. Showing container logs:"
+            docker compose logs --tail=50
+            exit 1
+          fi
+
+          # Verify reverse proxy container
+          if docker ps --filter "name=portfolio-caddy" --filter "status=running" | grep -q portfolio-caddy; then
+            echo "✅ Caddy reverse proxy is running with SSL configured."
+          else
+            echo "❌ Caddy reverse proxy is not running!"
+            docker logs portfolio-caddy --tail=50
+            exit 1
+          fi
+
+      - name: 🧹 Docker Cleanup (Prune Dangling Resources)
+        if: always()
+        run: |
+          echo "Cleaning up dangling images and build cache..."
+          docker image prune -f
+          echo "=== Disk Space After Deploy ==="
+          df -h /
+
+      - name: 📋 Deployment Summary
+        if: success()
+        run: |
+          echo "### 🚀 Production Deployment Successful!" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| Metric | Value |" >> $GITHUB_STEP_SUMMARY
+          echo "| :--- | :--- |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Domain** | [https://arunagiri.dev](https://arunagiri.dev) |" >> $GITHUB_STEP_SUMMARY
+          echo "| **SSL Certificate** | Let's Encrypt (Automated ACME TLS) |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Environment** | Production (Ubuntu Linux x64) |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Runner Type** | GitHub Self-Hosted Runner |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Commit** | \`${{ github.sha }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Branch** | \`${{ github.ref_name }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| **Triggered By** | @${{ github.actor }} |" >> $GITHUB_STEP_SUMMARY
