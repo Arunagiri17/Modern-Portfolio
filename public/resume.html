@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -31,10 +32,11 @@
       background: #111827;
       color: #fff;
       border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     }
 
-    .toolbar a, .toolbar button {
+    .toolbar a,
+    .toolbar button {
       background: #8b5cf6;
       color: white;
       border: none;
@@ -47,7 +49,8 @@
       transition: background 0.2s;
     }
 
-    .toolbar a:hover, .toolbar button:hover {
+    .toolbar a:hover,
+    .toolbar button:hover {
       background: #7c3aed;
     }
 
@@ -56,7 +59,7 @@
       margin: 0 auto 30px auto;
       background: #fff;
       padding: 36px 42px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
       min-height: 1100px;
     }
 
@@ -91,7 +94,7 @@
     /* Layout */
     .content-grid {
       display: grid;
-      grid-template-columns: 31% 69%;
+      grid-template-columns: 31% 65%;
       gap: 24px;
     }
 
@@ -226,18 +229,22 @@
         color: #000;
         font-size: 10.5px;
       }
+
       .toolbar {
         display: none !important;
       }
+
       .resume-container {
         padding: 10px 20px;
         box-shadow: none;
         max-width: 100%;
         margin: 0;
       }
+
       .divider {
         background: #64748b;
       }
+
       @page {
         margin: 0.5cm;
         size: A4 portrait;
@@ -245,6 +252,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <div class="toolbar">
@@ -271,9 +279,9 @@
       <div class="left-col">
         <h2 class="section-title">CERTIFICATION</h2>
         <div class="edu-block">
-          <div class="cert-badge">AWS SAA-C03</div>
+          <!-- <div class="cert-badge">AWS SAA-C03</div> -->
           <div class="edu-name">AWS Certified Solutions Architect &ndash; Associate</div>
-          <div class="edu-detail">Amazon Web Services (2024)</div>
+          <div class="edu-detail">Amazon Web Services (2026)</div>
         </div>
 
         <h2 class="section-title">EDUCATION</h2>
@@ -289,7 +297,7 @@
 
         <h2 class="section-title">LINKS</h2>
         <div class="links-block">
-          <div><a href="https://github.com/Arunagiri17" target="_blank">Portfolio 🔗</a></div>
+          <div><a href="https://arunagiri.dev" target="_blank">Portfolio 🔗</a></div>
           <div><a href="https://www.linkedin.com/in/arunagiri17/" target="_blank">LinkedIn 🔗</a></div>
           <div><a href="https://github.com/Arunagiri17" target="_blank">Github 🔗</a></div>
         </div>
@@ -336,25 +344,35 @@
 
         <div class="exp-item">
           <div class="item-header">
-            <span class="item-company">U2 Breakthrough Technology</span> | <span class="item-title">Full Stack &amp; Cloud Developer</span>
+            <span class="item-company">U2 Breakthrough Technology</span> | <span class="item-title">Full Stack &amp;
+              Cloud Developer</span>
           </div>
           <div class="item-meta">Apr 2024 &ndash; Present | Coimbatore, Tamilnadu</div>
           <ul class="bullets">
-            <li>Created and optimized production web applications with <strong>React</strong> and <strong>Next.js</strong>, focusing on performance efficiency and cloud integration on AWS.</li>
-            <li>Dockerized microservices using multi-stage builds, reducing image sizes by 40% and cutting deployment rollouts by 50% via automated <strong>GitHub Actions CI/CD</strong> pipelines.</li>
-            <li>Resolved complex technical issues through debugging and troubleshooting, optimizing application stability, server latency, and production reliability.</li>
+            <li>Created and optimized production web applications with <strong>React</strong> and
+              <strong>Next.js</strong>, focusing on performance efficiency and cloud integration on AWS.
+            </li>
+            <li>Dockerized microservices using multi-stage builds, reducing image sizes by 40% and cutting deployment
+              rollouts by 50% via automated <strong>GitHub Actions CI/CD</strong> pipelines.</li>
+            <li>Resolved complex technical issues through debugging and troubleshooting, optimizing application
+              stability, server latency, and production reliability.</li>
           </ul>
         </div>
 
         <div class="exp-item">
           <div class="item-header">
-            <span class="item-company">Seyyone Software Solutions</span> | <span class="item-title">Full Stack Developer</span>
+            <span class="item-company">Seyyone Software Solutions</span> | <span class="item-title">Full Stack
+              Developer</span>
           </div>
           <div class="item-meta">Oct 2023 &ndash; Mar 2024 | Coimbatore, Tamilnadu</div>
           <ul class="bullets">
-            <li>Developed and maintained web applications using Angular and React, ensuring responsive design and optimal user experience.</li>
-            <li>Architected backend services and server-side logic with <strong>Python (FastAPI)</strong>, driving API development and integration, resulting in a <strong>30% improvement in system efficiency</strong> and reducing error rates by 15%.</li>
-            <li>Designed and managed databases in <strong>MySQL</strong>, optimizing queries, creating indexes, and ensuring data integrity and security.</li>
+            <li>Developed and maintained web applications using Angular and React, ensuring responsive design and
+              optimal user experience.</li>
+            <li>Architected backend services and server-side logic with <strong>Python (FastAPI)</strong>, driving API
+              development and integration, resulting in a <strong>30% improvement in system efficiency</strong> and
+              reducing error rates by 15%.</li>
+            <li>Designed and managed databases in <strong>MySQL</strong>, optimizing queries, creating indexes, and
+              ensuring data integrity and security.</li>
           </ul>
         </div>
 
@@ -362,43 +380,59 @@
 
         <div class="exp-item">
           <div class="item-header">
-            <span class="item-title">Multi-Region AWS EKS Cluster 🔗</span> : <span class="project-tech">Terraform | Kubernetes | ArgoCD | Helm</span>
+            <span class="item-title">Multi-Region AWS EKS Cluster 🔗</span> : <span class="project-tech">Terraform |
+              Kubernetes | ArgoCD | Helm</span>
           </div>
           <ul class="bullets">
-            <li>Provisioned a highly available, multi-AZ Kubernetes cluster on AWS using modular <strong>Terraform</strong> with S3 remote state and DynamoDB locks.</li>
-            <li>Configured <strong>ArgoCD</strong> GitOps continuous delivery, AWS ALB Ingress Controller, external-dns, and IRSA (IAM Roles for Service Accounts) for zero-trust security.</li>
-            <li>Reduced compute expenses by 45% using Spot instance auto-scaling worker nodes while ensuring 99.99% service availability.</li>
+            <li>Provisioned a highly available, multi-AZ Kubernetes cluster on AWS using modular
+              <strong>Terraform</strong> with S3 remote state and DynamoDB locks.
+            </li>
+            <li>Configured <strong>ArgoCD</strong> GitOps continuous delivery, AWS ALB Ingress Controller, external-dns,
+              and IRSA (IAM Roles for Service Accounts) for zero-trust security.</li>
+            <li>Reduced compute expenses by 45% using Spot instance auto-scaling worker nodes while ensuring 99.99%
+              service availability.</li>
           </ul>
         </div>
 
         <div class="exp-item">
           <div class="item-header">
-            <span class="item-title">Enterprise DevSecOps Pipeline 🔗</span> : <span class="project-tech">GitHub Actions | Trivy | SonarQube | AWS ECS</span>
+            <span class="item-title">Enterprise DevSecOps Pipeline 🔗</span> : <span class="project-tech">GitHub Actions
+              | Trivy | SonarQube | AWS ECS</span>
           </div>
           <ul class="bullets">
-            <li>Architected an automated zero-trust CI/CD pipeline integrating <strong>SonarQube SAST</strong> and <strong>Trivy</strong> container vulnerability scans to block critical CVEs prior to registry upload.</li>
-            <li>Automated blue/green rolling deployments to serverless <strong>AWS ECS Fargate</strong> via AWS CodeDeploy, achieving zero-downtime releases and cutting deployment duration from 14 to 3.5 minutes.</li>
+            <li>Architected an automated zero-trust CI/CD pipeline integrating <strong>SonarQube SAST</strong> and
+              <strong>Trivy</strong> container vulnerability scans to block critical CVEs prior to registry upload.
+            </li>
+            <li>Automated blue/green rolling deployments to serverless <strong>AWS ECS Fargate</strong> via AWS
+              CodeDeploy, achieving zero-downtime releases and cutting deployment duration from 14 to 3.5 minutes.</li>
           </ul>
         </div>
 
         <div class="exp-item">
           <div class="item-header">
-            <span class="item-title">Microservices Observability Suite 🔗</span> : <span class="project-tech">Prometheus | Grafana | Loki | Python</span>
+            <span class="item-title">Microservices Observability Suite 🔗</span> : <span class="project-tech">Prometheus
+              | Grafana | Loki | Python</span>
           </div>
           <ul class="bullets">
-            <li>Implemented a centralized cloud monitoring platform tracking the <strong>4 Golden Signals of SRE</strong> across distributed microservices.</li>
-            <li>Instrumented FastAPI APIs with Prometheus metrics exporters and configured custom Grafana dashboards for latency, CPU/memory saturation, and 5xx error budgets.</li>
-            <li>Built proactive <strong>Alertmanager</strong> alert rules routing critical incident notifications to Slack, reducing MTTR to &lt; 2 minutes.</li>
+            <li>Implemented a centralized cloud monitoring platform tracking the <strong>4 Golden Signals of
+                SRE</strong> across distributed microservices.</li>
+            <li>Instrumented FastAPI APIs with Prometheus metrics exporters and configured custom Grafana dashboards for
+              latency, CPU/memory saturation, and 5xx error budgets.</li>
+            <li>Built proactive <strong>Alertmanager</strong> alert rules routing critical incident notifications to
+              Slack, reducing MTTR to &lt; 2 minutes.</li>
           </ul>
         </div>
 
         <div class="exp-item">
           <div class="item-header">
-            <span class="item-title">Serverless Event-Driven Platform &amp; DR 🔗</span> : <span class="project-tech">AWS Lambda | EventBridge | SQS | DynamoDB</span>
+            <span class="item-title">Serverless Event-Driven Platform &amp; DR 🔗</span> : <span
+              class="project-tech">AWS Lambda | EventBridge | SQS | DynamoDB</span>
           </div>
           <ul class="bullets">
-            <li>Designed a decoupled event-driven data pipeline on AWS utilizing API Gateway, Lambda, EventBridge, and SQS FIFO dead-letter queues.</li>
-            <li>Automated cross-region disaster recovery replication with KMS envelope encryption, validating RPO &lt; 5 minutes and RTO &lt; 15 minutes.</li>
+            <li>Designed a decoupled event-driven data pipeline on AWS utilizing API Gateway, Lambda, EventBridge, and
+              SQS FIFO dead-letter queues.</li>
+            <li>Automated cross-region disaster recovery replication with KMS envelope encryption, validating RPO &lt; 5
+              minutes and RTO &lt; 15 minutes.</li>
           </ul>
         </div>
 
@@ -407,4 +441,5 @@
   </div>
 
 </body>
+
 </html>
