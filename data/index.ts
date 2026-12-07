@@ -13,7 +13,7 @@ export const heroData = {
   tagline: "ARCHITECTING RESILIENT CLOUD INFRASTRUCTURE & AUTOMATION",
   title: "DevOps & Cloud Engineer with Full-Stack Development Depth",
   description:
-    "Hi, I'm Arunagiri K. I design, automate, and scale cloud infrastructure on AWS. Blending 1+ years of production full-stack engineering (FastAPI, React, Next.js, MySQL) with enterprise DevOps (Terraform, Kubernetes, Docker, CI/CD, Observability) to build resilient, cost-efficient, and secure platforms.",
+    "Hi, I'm Arunagiri K. I design, automate, and scale cloud infrastructure on AWS. Blending 3+ years of production full-stack engineering (FastAPI, React, Next.js, MySQL) with enterprise DevOps (Terraform, Kubernetes, Docker, CI/CD, Observability) to build resilient, cost-efficient, and secure platforms.",
 };
 
 export const certificationData = {
@@ -127,7 +127,7 @@ export const workExperience = [
     company: "U2 Breakthrough Technology",
     title: "Full Stack & Cloud Infrastructure Engineer",
     period: "Apr 2024 - Present | Coimbatore, Tamil Nadu",
-    desc: "Spearheaded full-stack application development with React and Next.js while leading cloud deployment workflows on AWS. Dockerized microservices, created automated GitHub Actions CI/CD pipelines, and reduced production incident resolution time by 35% through enhanced logging and troubleshooting.",
+    desc: "Spearheaded production web application development with React and Next.js while leading cloud integration on AWS. Dockerized microservices using multi-stage builds (reducing image sizes by 40%), built automated GitHub Actions CI/CD pipelines cutting deployment rollouts by 50%, and resolved complex production issues to optimize latency and reliability.",
     skills: ["Next.js", "React", "Docker", "AWS", "CI/CD", "Performance Tuning"],
     className: "md:col-span-2",
     thumbnail: "/exp2.svg",
@@ -146,7 +146,7 @@ export const workExperience = [
     id: 3,
     company: "AWS Solutions Architecture & Cloud Engineering",
     title: "Cloud & DevOps Solutions Architect (Certified)",
-    period: "2024 | Independent / Hands-on Labs",
+    period: "2026 | Amazon Web Services (SAA-C03)",
     desc: "Architected production-grade enterprise cloud infrastructures on AWS utilizing Terraform IaC, Amazon EKS, ECS, and Serverless frameworks. Validated mastery across AWS Well-Architected Framework pillars, achieving official AWS Solutions Architect – Associate certification.",
     skills: ["AWS", "Terraform", "Kubernetes", "Docker", "DevSecOps", "Cost Optimization"],
     className: "md:col-span-2",
@@ -157,7 +157,7 @@ export const workExperience = [
     company: "Engineering & Automation Foundation",
     title: "Software Engineering & Automation",
     period: "2020 - 2024 | KPR Institute of Engineering & Technology",
-    desc: "Completed B.E. (GPA 8.1/10). Grounded in Data Structures, Object-Oriented Systems, Linux operating system internals, Database Management Systems, and Python scripting for automated workflows.",
+    desc: "Completed B.E. in Biomedical Engineering (GPA 8.1/10). Grounded in Data Structures, Object-Oriented Systems, Linux operating system internals, Database Management Systems, and Python scripting for automated workflows.",
     skills: ["Linux Shell", "Data Structures", "Python Scripting", "System Design", "Networking"],
     className: "md:col-span-2",
     thumbnail: "/exp4.svg",
@@ -192,7 +192,7 @@ export const skillsCategories = [
   {
     category: "Observability & SRE",
     items: [
-      { name: "Prometheus & Grafana", level: "Proficient", desc: "Cluster monitoring, custom metric exporters, alert rules" },
+      { name: "Prometheus & Grafana", level: "Proficient", desc: "4 Golden Signals monitoring, custom metric exporters, Alertmanager rules to Slack" },
       { name: "CloudWatch & Loki", level: "Proficient", desc: "Centralized logging, metric filters, incident notification" },
     ],
   },

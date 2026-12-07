@@ -3,7 +3,7 @@
 import { projects } from "@/data";
 import React, { useState } from "react";
 import { PinContainer } from "./UI/3d-pin";
-import { FaLocationArrow, FaGithub, FaCheck, FaServer, FaGears, FaBookOpen } from "react-icons/fa6";
+import { FaLocationArrow, FaGithub, FaCheck, FaServer, FaGears } from "react-icons/fa6";
 import { SiAmazonaws, SiTerraform, SiKubernetes, SiDocker, SiGithubactions, SiPrometheus, SiGrafana, SiPython, SiArgo, SiLinux } from "react-icons/si";
 
 // Map icon names to React Icon components
@@ -39,7 +39,7 @@ const RecentProjects = () => {
 
   return (
     <section className="py-20 relative z-10" id="projects">
-      <div className="text-center mb-6">
+      <div className="text-center mb-12">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-purple/40 bg-purple/10 text-purple text-xs font-semibold uppercase tracking-wider mb-3">
           <FaGears className="text-sm" /> Enterprise Architectures
         </div>
@@ -49,29 +49,6 @@ const RecentProjects = () => {
         <p className="text-white-200 text-sm md:text-base max-w-2xl mx-auto mt-3">
           Engineered for high scalability, zero-downtime reliability, and cost-effective automation on AWS. These projects showcase real-world infrastructure and DevSecOps capabilities.
         </p>
-      </div>
-
-      {/* Guide Banner Notice */}
-      <div className="max-w-4xl mx-auto mb-10 p-4 rounded-2xl bg-gradient-to-r from-blue-900/30 via-purple/20 to-blue-900/30 border border-purple/30 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-        <div className="flex items-center gap-3">
-          <div className="p-2.5 rounded-xl bg-purple/20 text-purple shrink-0">
-            <FaBookOpen className="text-lg" />
-          </div>
-          <div>
-            <h4 className="text-sm font-bold text-white">Full Implementation Roadmap Available</h4>
-            <p className="text-xs text-neutral-300">
-              Complete step-by-step technical blueprints, Terraform code, and interview defense guides are documented in our repository guide.
-            </p>
-          </div>
-        </div>
-        <a
-          href="https://github.com/Arunagiri17/Modern-Portfolio/blob/main/DEVOPS_PROJECTS_ROADMAP.md"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="whitespace-nowrap px-4 py-2 text-xs font-bold rounded-xl bg-purple hover:bg-purple/80 text-white transition-all shadow-lg shadow-purple/20"
-        >
-          View Project Roadmap
-        </a>
       </div>
 
       <div className="flex flex-wrap items-center justify-center p-4 gap-x-16 gap-y-12 mt-6">

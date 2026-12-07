@@ -47,7 +47,7 @@ const Hero = () => {
           />
 
           <p className="text-center md:tracking-wide mb-8 text-sm md:text-base lg:text-lg text-neutral-300 max-w-3xl leading-relaxed">
-            Hi, I&apos;m <span className="text-white font-bold">Arunagiri K</span>. A Cloud &amp; DevOps Engineer with 1+ years of production full-stack background (Python, FastAPI, React, MySQL). I bridge the gap between application code and cloud platforms — architecting secure, cost-optimized, and self-healing systems on AWS with Terraform, Kubernetes, and automated CI/CD pipelines.
+            Hi, I&apos;m <span className="text-white font-bold">Arunagiri K</span>. A Cloud &amp; DevOps Engineer with 3+ years of production full-stack background (Python, FastAPI, React, MySQL). I bridge the gap between application code and cloud platforms — architecting secure, cost-optimized, and self-healing systems on AWS with Terraform, Kubernetes, and automated CI/CD pipelines.
           </p>
 
           {/* Action Buttons */}
@@ -84,7 +84,7 @@ const Hero = () => {
               <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Certified Architect</span>
             </div>
             <div className="flex flex-col items-center justify-center text-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-purple whitespace-nowrap">1+ Years</span>
+              <span className="text-2xl md:text-3xl font-extrabold text-purple whitespace-nowrap">3+ Years</span>
               <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Production Exp.</span>
             </div>
             <div className="flex flex-col items-center justify-center text-center">

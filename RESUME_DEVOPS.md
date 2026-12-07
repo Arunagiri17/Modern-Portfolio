@@ -1,17 +1,17 @@
 # Arunagiri K
 **DevOps & Cloud Engineer | AWS Certified Solutions Architect**  
-arunagiri1706@gmail.com | +91 9843917391 | Tirupur, Tamil Nadu, India  
+arunagiri1706@gmail.com | Tirupur, Tamil Nadu, India  
 [Portfolio](https://github.com/Arunagiri17) | [LinkedIn](https://www.linkedin.com/in/arunagiri17/) | [GitHub](https://github.com/Arunagiri17)
 
 ---
 
 ## PROFESSIONAL SUMMARY
-Results-driven DevOps & Cloud Platform Engineer and **AWS Certified Solutions Architect – Associate** with 1+ years of production full-stack engineering background (Python/FastAPI, Next.js, MySQL). Proven track record in designing multi-AZ resilient cloud architectures on AWS, automating zero-downtime CI/CD pipelines, provisioning infrastructure via Terraform, and managing containerized workloads on Kubernetes (EKS). Possesses unique cross-functional depth to troubleshoot application code, optimize database performance, and eliminate infrastructure bottlenecks.
+Results-driven DevOps & Cloud Platform Engineer and **AWS Certified Solutions Architect – Associate** with 3+ years of production full-stack engineering background (Python/FastAPI, Next.js, MySQL). Proven track record in designing multi-AZ resilient cloud architectures on AWS, automating zero-downtime CI/CD pipelines, provisioning infrastructure via Terraform, and managing containerized workloads on Kubernetes (EKS). Possesses unique cross-functional depth to troubleshoot application code, optimize database performance, and eliminate infrastructure bottlenecks.
 
 ---
 
 ## CERTIFICATIONS & COURSEWORK
-- **AWS Certified Solutions Architect – Associate (SAA-C03)** — Amazon Web Services (2024)
+- **AWS Certified Solutions Architect – Associate (SAA-C03)** — Amazon Web Services (2026)
 - **Relevant Coursework:** Distributed Cloud Architecture, Database Management Systems, Data Structures & Algorithms, Object-Oriented System Design, Linux Systems Administration.
 
 ---

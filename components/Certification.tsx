@@ -58,7 +58,7 @@ const Certification = () => {
             </p>
 
             <a
-              href="https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+              href="https://www.credly.com/badges/eeaa183f-8132-4987-ae4d-97039dd3fb82/public_url"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-xs font-semibold px-4 py-2.5 rounded-xl bg-amber-500/20 text-amber-300 border border-amber-500/40 hover:bg-amber-500/30 transition-colors w-full justify-center"

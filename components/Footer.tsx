@@ -1,6 +1,6 @@
 import React from "react";
 import MagicButton from "./UI/MagicButton";
-import { FaLocationArrow, FaEnvelope, FaPhone, FaMapMarkerAlt, FaFileAlt } from "react-icons/fa";
+import { FaLocationArrow, FaEnvelope, FaMapMarkerAlt, FaFileAlt } from "react-icons/fa";
 import { FaGithub, FaLinkedin } from "react-icons/fa6";
 import { socialMedia } from "@/data";
 
@@ -20,10 +20,6 @@ const Footer = () => {
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.1]">
             <FaEnvelope className="text-purple" />
             <span>arunagiri1706@gmail.com</span>
-          </div>
-          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.1]">
-            <FaPhone className="text-emerald-400" />
-            <span>+91 9843917391</span>
           </div>
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.1]">
             <FaMapMarkerAlt className="text-rose-400" />

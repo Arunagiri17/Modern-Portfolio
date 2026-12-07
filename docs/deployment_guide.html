@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beginner's Guide: Portfolio Deployment Architecture & CI/CD on Ubuntu</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 14mm 18mm 14mm;
+      @bottom-right {
+        content: counter(page);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.55;
+      font-size: 10.5pt;
+    }
+
+    .header-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 60%, #312e81 100%);
+      color: white;
+      padding: 24px 28px;
+      border-radius: 12px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .header-banner h1 {
+      font-size: 20pt;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+      color: #ffffff;
+    }
+
+    .header-banner .subtitle {
+      font-size: 11pt;
+      color: #cbd5e1;
+      margin-bottom: 12px;
+    }
+
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 8.5pt;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.15);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .badge.green {
+      background: #065f46;
+      border-color: #059669;
+      color: #ecfdf5;
+    }
+
+    .badge.blue {
+      background: #1e3a8a;
+      border-color: #2563eb;
+      color: #eff6ff;
+    }
+
+    h2 {
+      font-size: 14pt;
+      color: #0f172a;
+      margin-top: 24px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h3 {
+      font-size: 11.5pt;
+      color: #1e293b;
+      margin-top: 14px;
+      margin-bottom: 6px;
+    }
+
+    p {
+      margin-bottom: 10px;
+      color: #334155;
+    }
+
+    .callout {
+      background: #f8fafc;
+      border-left: 4px solid #4f46e5;
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 14px 0;
+      font-size: 9.5pt;
+    }
+
+    .callout.success {
+      border-left-color: #10b981;
+      background: #f0fdf4;
+    }
+
+    .callout.tip {
+      border-left-color: #0284c7;
+      background: #f0f9ff;
+    }
+
+    .callout strong {
+      color: #0f172a;
+    }
+
+    .diagram-box {
+      background: #0f172a;
+      color: #f1f5f9;
+      padding: 16px;
+      border-radius: 8px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 8.5pt;
+      line-height: 1.45;
+      margin: 14px 0;
+      overflow-x: auto;
+      border: 1px solid #334155;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 9pt;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 8px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    .step-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      page-break-inside: avoid;
+    }
+
+    .step-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      background: #4f46e5;
+      color: white;
+      font-weight: 800;
+      font-size: 9.5pt;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .step-title {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    code {
+      font-family: Consolas, "Courier New", monospace;
+      background: #f1f5f9;
+      color: #b91c1c;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-size: 9pt;
+    }
+
+    pre code {
+      background: transparent;
+      color: #38bdf8;
+      padding: 0;
+    }
+
+    .code-block {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 10px 14px;
+      border-radius: 6px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 8.5pt;
+      margin: 8px 0;
+      line-height: 1.4;
+      overflow-x: auto;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 12px 0;
+    }
+
+    .card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 12px;
+    }
+
+    .card h4 {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 4px;
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+
+    .footer {
+      margin-top: 30px;
+      padding-top: 12px;
+      border-top: 1px solid #cbd5e1;
+      font-size: 8.5pt;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1: COVER & BIG PICTURE -->
+  <div class="header-banner">
+    <h1>Beginner's Guide to Production Deployment</h1>
+    <div class="subtitle">Complete Architecture & CI/CD Pipeline for <strong>arunagiri.dev</strong></div>
+    <div class="meta-badges">
+      <span class="badge green">● Status: Production Live</span>
+      <span class="badge blue">Target: Ubuntu Linux x64</span>
+      <span class="badge">Next.js 14 Standalone</span>
+      <span class="badge">Docker & Compose</span>
+      <span class="badge">Let's Encrypt SSL</span>
+      <span class="badge">GitHub Self-Hosted Runner</span>
+    </div>
+  </div>
+
+  <h2>1. The Big Picture: How Your Website Works</h2>
+  <p>
+    When you build a web application on your local laptop, it only exists on <code>localhost:3000</code>. To make it accessible worldwide at <strong>https://arunagiri.dev</strong> with continuous automated updates, 5 key technologies work together like a well-coordinated team:
+  </p>
+
+  <div class="diagram-box">
+[ VISITOR BROWSER ]
+       │
+       ▼ (1) Types "https://arunagiri.dev"
+[ DOMAIN NAME SYSTEM (DNS) ] ──▶ Translates domain name to your Ubuntu Server IP
+       │
+       ▼ (2) Inbound Traffic on Port 443 (HTTPS)
+[ UBUNTU HOST FIREWALL ] ──────▶ Allows secure web traffic through to Docker
+       │
+       ▼ (3) Reverse Proxy & SSL Guard
+[ CADDY CONTAINER ] ───────────▶ Manages Let's Encrypt SSL Certificate & TLS encryption
+       │
+       ▼ (4) Internal Proxy (Port 3000)
+[ NEXT.JS APP CONTAINER ] ─────▶ Runs your production portfolio application
+       ▲
+       │ (5) Builds & updates container automatically on "git push"
+[ GITHUB SELF-HOSTED RUNNER ] ◀─ Runs 24/7 as a background service on your server
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h4>🌐 1. Domain & DNS</h4>
+      <p style="font-size: 8.5pt; margin: 0;">
+        Think of DNS like a digital phone directory. It maps the human-friendly name <code>arunagiri.dev</code> to your server's numeric public IP address.
+      </p>
+    </div>
+    <div class="card">
+      <h4>🔒 2. SSL & Reverse Proxy (Caddy)</h4>
+      <p style="font-size: 8.5pt; margin: 0;">
+        The front-door security guard. It automatically requests Let's Encrypt SSL certificates (the padlock icon) and securely forwards traffic.
+      </p>
+    </div>
+    <div class="card">
+      <h4>📦 3. Containerization (Docker)</h4>
+      <p style="font-size: 8.5pt; margin: 0;">
+        Packs your Next.js website and all its exact dependencies into an isolated, lightweight box so it runs reliably anywhere without conflicts.
+      </p>
+    </div>
+    <div class="card">
+      <h4>🤖 4. CI/CD Runner (GitHub Actions)</h4>
+      <p style="font-size: 8.5pt; margin: 0;">
+        An automated worker installed inside your Ubuntu server. Every time you push code to GitHub, it wakes up, rebuilds the container, and deploys it.
+      </p>
+    </div>
+  </div>
+
+  <div class="callout tip">
+    <strong>💡 Why Self-Hosted Runner is Special:</strong> Traditional CI/CD requires storing your server's private SSH keys in GitHub secrets so GitHub can log into your server. With a <em>Self-Hosted Runner</em>, the runner lives <strong>inside</strong> your server and safely asks GitHub for jobs over outbound HTTPS. Your server never needs SSH open to the world!
+  </div>
+
+  <!-- PAGE 2: STEP BY STEP BREAKDOWN -->
+  <div class="page-break"></div>
+
+  <h2>2. Step-by-Step Implementation Breakdown</h2>
+
+  <div class="step-card">
+    <div class="step-header">
+      <div class="step-num">1</div>
+      <div class="step-title">Optimizing Next.js for Containers (Standalone Mode)</div>
+    </div>
+    <p>
+      In standard development, running a Next.js application requires a huge <code>node_modules</code> folder (often 1GB+). On a 4GB RAM cloud server, this wastes memory and disk space.
+    </p>
+    <p>
+      <strong>What was done:</strong> We added <code>output: "standalone"</code> inside <code>next.config.mjs</code>:
+    </p>
+    <div class="code-block">
+// next.config.mjs
+const nextConfig = {
+  output: "standalone",
+};
+export default nextConfig;
+    </div>
+    <p style="font-size: 8.5pt; color: #475569;">
+      <strong>Result:</strong> Next.js automatically bundles only the exact production files needed into <code>.next/standalone</code>. The final container is reduced from over 1.2 GB down to just <strong>~160 MB</strong>!
+    </p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-header">
+      <div class="step-num">2</div>
+      <div class="step-title">Multi-Stage Docker Packaging (Dockerfile)</div>
+    </div>
+    <p>
+      A Dockerfile is a recipe for building your app's isolated container. We used a <strong>multi-stage build</strong> (like preparing food in a kitchen before serving only the finished dish):
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Stage</th>
+          <th>Base Image</th>
+          <th>Job / Responsibility</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. deps</strong></td>
+          <td><code>node:20-alpine</code></td>
+          <td>Installs project dependencies with <code>npm ci</code>.</td>
+        </tr>
+        <tr>
+          <td><strong>2. builder</strong></td>
+          <td><code>node:20-alpine</code></td>
+          <td>Compiles TypeScript, Tailwind CSS, and builds standalone bundle.</td>
+        </tr>
+        <tr>
+          <td><strong>3. runner</strong></td>
+          <td><code>node:20-alpine</code></td>
+          <td>Runs production server as a secure, non-root user (<code>nextjs</code>) on port 3000.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="step-card">
+    <div class="step-header">
+      <div class="step-num">3</div>
+      <div class="step-title">Automated Let's Encrypt SSL with Caddy</div>
+    </div>
+    <p>
+      Websites must use HTTPS (port 443) to protect visitor privacy. Instead of manually running certbot commands and renewing certificates every 90 days, we used <strong>Caddy Reverse Proxy</strong>:
+    </p>
+    <div class="code-block">
+# Caddyfile
+arunagiri.dev, www.arunagiri.dev {
+    reverse_proxy portfolio:3000
+    encode zstd gzip
+}
+    </div>
+    <p style="font-size: 8.5pt; color: #475569;">
+      <strong>How Caddy handles SSL:</strong> On startup, Caddy talks to Let's Encrypt, completes the HTTP-01 verification challenge, stores certificates in a persistent Docker volume (<code>caddy_data</code>), and renews them automatically 30 days before expiration.
+    </p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-header">
+      <div class="step-num">4</div>
+      <div class="step-title">Multi-Container Coordination (docker-compose.yml)</div>
+    </div>
+    <p>
+      <code>docker-compose.yml</code> connects the Next.js app and the Caddy proxy inside a private virtual network (<code>portfolio-net</code>). The Next.js app is only accessible inside Docker, while Caddy handles public web traffic on ports 80 and 443.
+    </p>
+  </div>
+
+  <!-- PAGE 3: CI/CD & TROUBLESHOOTING -->
+  <div class="page-break"></div>
+
+  <h2>3. The Automated CI/CD Pipeline (.github/workflows/deploy.yml)</h2>
+  <p>
+    Whenever you run <code>git push origin main</code> from your computer, here is the automated step-by-step lifecycle:
+  </p>
+
+  <div class="step-card">
+    <div class="step-header">
+      <div class="step-num">1</div>
+      <div class="step-title">Workflow Trigger & Runner Pick-up</div>
+    </div>
+    <p style="font-size: 8.5pt; margin: 0;">
+      GitHub detects the push to <code>main</code> and dispatches the job. The <strong>Self-Hosted Runner</strong> daemon running on your Ubuntu server immediately claims the job.
+    </p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-header">
+      <div class="step-num">2</div>
+      <div class="step-title">Source Checkout & Environment Validation</div>
+    </div>
+    <p style="font-size: 8.5pt; margin: 0;">
+      The runner checks out your newest Git commit and verifies Docker engine status, user permissions, and host disk space.
+    </p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-header">
+      <div class="step-num">3</div>
+      <div class="step-title">Build & Rolling Container Swap</div>
+    </div>
+    <p style="font-size: 8.5pt; margin: 0;">
+      Executes <code>docker compose up -d --build --remove-orphans</code>. Docker builds the new standalone image and replaces the old container with zero downtime.
+    </p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-header">
+      <div class="step-num">4</div>
+      <div class="step-title">Automated Health Check & Garbage Collection</div>
+    </div>
+    <p style="font-size: 8.5pt; margin: 0;">
+      The workflow tests the container health. Once healthy, it executes <code>docker image prune -f</code> to clean up obsolete Docker cache, keeping your server's 40GB disk tidy!
+    </p>
+  </div>
+
+  <h2>4. Key Lesson: The Docker Socket Permission Fix</h2>
+  <div class="callout success">
+    <strong>💡 Why did you see <code>permission denied while trying to connect to docker API</code>?</strong><br>
+    The Docker daemon runs as <code>root</code> and communicates through a special Unix file: <code>/var/run/docker.sock</code>.<br>
+    Regular Linux users cannot touch this file unless they belong to the <code>docker</code> group. By running:
+    <div class="code-block">
+sudo usermod -aG docker ubuntu
+sudo systemctl restart actions.runner.*
+    </div>
+    You added the <code>ubuntu</code> user to the group and restarted the runner service so it inherited the new permissions.
+  </div>
+
+  <h2>5. Helpful Day-to-Day Operations Cheatsheet</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Action</th>
+        <th>Command</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Check Running Containers</strong></td>
+        <td><code>docker compose ps</code></td>
+        <td>Shows status (e.g. <em>Up (healthy)</em>) for app and Caddy.</td>
+      </tr>
+      <tr>
+        <td><strong>View Live Website Logs</strong></td>
+        <td><code>docker compose logs -f portfolio</code></td>
+        <td>Streams real-time Next.js requests and server console output.</td>
+      </tr>
+      <tr>
+        <td><strong>View SSL / Proxy Logs</strong></td>
+        <td><code>docker compose logs -f caddy</code></td>
+        <td>Verifies Let's Encrypt certificate renewals and incoming HTTPS requests.</td>
+      </tr>
+      <tr>
+        <td><strong>Check Runner Service</strong></td>
+        <td><code>sudo systemctl status actions.runner.*</code></td>
+        <td>Ensures your GitHub Actions runner is active and listening for pushes.</td>
+      </tr>
+      <tr>
+        <td><strong>Check Server Memory & Disk</strong></td>
+        <td><code>free -h && df -h /</code></td>
+        <td>Monitors RAM usage (~600MB used of 4GB) and available disk space.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="footer">
+    <span>Arunagiri K — DevOps & Cloud Platform Portfolio</span>
+    <span>Domain: <a href="https://arunagiri.dev" style="color: #4f46e5; text-decoration: none;">https://arunagiri.dev</a></span>
+  </div>
+
+</body>
+</html>

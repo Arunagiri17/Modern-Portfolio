@@ -14,7 +14,7 @@ Top-tier companies (such as Amazon, Microsoft, Uber, Razorpay, Atlassian, Cisco,
 4. **Reliability & Observability (SRE)**: Can you monitor systems, debug distributed incidents using metrics and logs, and design disaster recovery (RTO/RPO) strategies?
 
 ### Your Strategic Advantage: Full-Stack Developer + DevOps
-Most DevOps candidates only write bash scripts and lack deep software engineering skills. Because you have **1+ years of production experience building APIs in Python (FastAPI), managing MySQL databases, and writing frontend code in React/Next.js**, you possess the exact profile high-paying companies seek: **a DevOps Engineer who understands application internals, database query locks, network latency, and developer experience.**
+Most DevOps candidates only write bash scripts and lack deep software engineering skills. Because you have **3+ years of production experience building APIs in Python (FastAPI), managing MySQL databases, and writing frontend code in React/Next.js**, you possess the exact profile high-paying companies seek: **a DevOps Engineer who understands application internals, database query locks, network latency, and developer experience.**
 
 ---
 
