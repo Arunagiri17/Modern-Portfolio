@@ -21,7 +21,7 @@ Results-driven DevOps & Cloud Platform Engineer and **AWS Certified Solutions Ar
 - **Infrastructure as Code (IaC):** Terraform (Modular IaC, S3 Backend, Remote State Locking), Helm 3.
 - **Containerization & Orchestration:** Docker (Multi-stage builds, Rootless containers), Kubernetes (EKS, Pods, Services, Ingress, HPA, IRSA), ArgoCD (GitOps).
 - **CI/CD & DevSecOps:** GitHub Actions, Jenkins, SonarQube (SAST), Aqua Security Trivy, GitGuardian, HashiCorp Vault.
-- **Monitoring & Observability:** Prometheus, Grafana (Golden Signals Dashboards), Loki, Promtail, Alertmanager, AWS CloudWatch.
+- **Monitoring & Observability:** Prometheus, Grafana (Golden Signals Dashboards), Loki, Grafana Alloy, Alertmanager, AWS CloudWatch.
 - **Development & Scripting:** Python (FastAPI, PyTest, Boto3 SDK), Bash/Shell Scripting, Linux Internals, TypeScript, JavaScript, React.js, Next.js, MySQL.
 
 ---
@@ -55,16 +55,16 @@ Results-driven DevOps & Cloud Platform Engineer and **AWS Certified Solutions Ar
 ### **Enterprise DevSecOps Pipeline with SonarQube, Trivy & AWS ECS Fargate**  
 *GitHub Actions | AWS ECS (Fargate) | Amazon ECR | SonarQube | Trivy | CodeDeploy*
 - Engineered an automated zero-trust DevSecOps pipeline triggered via GitHub Actions on PRs and commits.
-- Integrated SonarQube static code quality gates and Trivy container vulnerability scanning, blocking any build containing High or Critical CVEs.
-- Configured Amazon ECR image tagging with Git commit SHAs and implemented Docker layer caching, reducing CI build times from 14 minutes to 3.5 minutes.
-- Executed automated blue/green rolling deployments to AWS ECS Fargate via AWS CodeDeploy with automatic rollback upon health probe failure.
+- Integrated SonarQube static code quality gates and Trivy container vulnerability scanning, blocking any build containing fixable High or Critical CVEs; the pipeline blocked 7 of 7 deliberately planted problems.
+- Configured Amazon ECR image tagging with Git commit SHAs and implemented Docker layer caching, reducing image build time from 13 seconds to 1.8 seconds.
+- Defined blue/green deployment to AWS ECS Fargate in Terraform, using AWS CodeDeploy with automatic rollback on 5xx alarms.
 
 ### **Microservices Observability & Monitoring Platform**  
-*Prometheus | Grafana | Loki | Promtail | Alertmanager | Python | OpenTelemetry*
-- Deployed a centralized cloud-native observability stack on Kubernetes monitoring the 4 Golden Signals of SRE (Latency, Traffic, Errors, Saturation).
+*Prometheus | Grafana | Loki | Grafana Alloy | Alertmanager | Python | OpenTelemetry*
+- Deployed a centralized cloud-native observability stack with Docker Compose monitoring the 4 Golden Signals of SRE (Latency, Traffic, Errors, Saturation).
 - Instrumented Python (FastAPI) and Node.js microservices with Prometheus metrics exporters and OpenTelemetry distributed tracing.
 - Built Grafana executive and operational dashboards visualizing P99 latency, container resource saturation, and HTTP 5xx error budgets.
-- Configured proactive Alertmanager rules routing critical alerts (pod crash loops, high error rates) to Slack, decreasing MTTR to under 2 minutes.
+- Configured Prometheus alert rules and Alertmanager routing for high error rates, slow responses, and failed uptime probes; error-rate and latency alerts arrived in under 60 seconds in fault-injection drills.
 
 ### **Serverless Event-Driven Data Platform & Automated Disaster Recovery**  
 *AWS Lambda | Amazon EventBridge | Amazon SQS FIFO | DynamoDB Global Tables | S3 CRR*

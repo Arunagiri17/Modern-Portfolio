@@ -45,8 +45,8 @@ Welcome to the repository for **Arunagiri K's** professional portfolio website. 
 ## 🚀 Featured Cloud & DevOps Projects
 
 1. **Multi-Region AWS EKS Cluster with Terraform & ArgoCD GitOps**: Multi-AZ Kubernetes cluster on AWS provisioned via modular Terraform with ArgoCD GitOps, AWS ALB Ingress, and Spot instance auto-scaling (saving 45% compute costs).
-2. **Enterprise DevSecOps Pipeline with SonarQube, Trivy & AWS ECS**: Zero-trust automated CI/CD pipeline integrating SAST, container CVE scanning, and zero-downtime blue/green deployments to AWS ECS Fargate.
-3. **Microservices Observability & Monitoring Platform**: End-to-end telemetry stack with Prometheus, Grafana, Loki, Promtail, and Alertmanager monitoring the 4 Golden Signals of SRE with MTTR < 2 minutes.
+2. **Enterprise DevSecOps Pipeline with SonarQube, Trivy & AWS ECS**: Zero-trust automated CI/CD pipeline integrating SAST, container CVE scanning, and blue/green deployment to AWS ECS Fargate defined in Terraform.
+3. **Microservices Observability & Monitoring Platform**: End-to-end telemetry stack with Prometheus, Grafana, Loki, Grafana Alloy, and Alertmanager monitoring the 4 Golden Signals of SRE, with alerts in under 60 s in fault-injection drills.
 4. **Serverless Event-Driven Data Platform & Automated Disaster Recovery**: Asynchronous event processing on AWS (API Gateway, Lambda, EventBridge, SQS FIFO, DynamoDB) with automated cross-region S3 disaster recovery (RPO < 5 min, RTO < 15 min).
 
 *For step-by-step blueprints, see [DEVOPS_PROJECTS_ROADMAP.md](./DEVOPS_PROJECTS_ROADMAP.md).*

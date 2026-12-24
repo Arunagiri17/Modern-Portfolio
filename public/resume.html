@@ -403,8 +403,8 @@
             <li>Architected an automated zero-trust CI/CD pipeline integrating <strong>SonarQube SAST</strong> and
               <strong>Trivy</strong> container vulnerability scans to block critical CVEs prior to registry upload.
             </li>
-            <li>Automated blue/green rolling deployments to serverless <strong>AWS ECS Fargate</strong> via AWS
-              CodeDeploy, achieving zero-downtime releases and cutting deployment duration from 14 to 3.5 minutes.</li>
+            <li>Defined blue/green deployment to serverless <strong>AWS ECS Fargate</strong> in Terraform with AWS
+              CodeDeploy, and cut image build time from 13 to 1.8 seconds with layer caching.</li>
           </ul>
         </div>
 
@@ -418,8 +418,8 @@
                 SRE</strong> across distributed microservices.</li>
             <li>Instrumented FastAPI APIs with Prometheus metrics exporters and configured custom Grafana dashboards for
               latency, CPU/memory saturation, and 5xx error budgets.</li>
-            <li>Built proactive <strong>Alertmanager</strong> alert rules routing critical incident notifications to
-              Slack, reducing MTTR to &lt; 2 minutes.</li>
+            <li>Built proactive <strong>Alertmanager</strong> alerting for error rates, latency, and uptime, with
+              error and latency alerts in under 60 seconds in fault-injection drills.</li>
           </ul>
         </div>
 
