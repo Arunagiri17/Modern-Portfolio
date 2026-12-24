@@ -105,18 +105,18 @@ export const projects = [
   {
     id: 4,
     title: "Serverless Event-Driven Data Platform & Automated Disaster Recovery on AWS",
-    des: "Resilient asynchronous microservice architecture on AWS leveraging API Gateway, Lambda, EventBridge, SQS FIFO queues, and DynamoDB. Features automated cross-region S3 disaster recovery with KMS envelope encryption and scheduled automated failover drills meeting strict RPO/RTO targets.",
+    des: "Resilient asynchronous microservice architecture on AWS leveraging API Gateway, Lambda, EventBridge, SQS FIFO queues, and DynamoDB. Features automated cross-region S3 disaster recovery with KMS envelope encryption and a repeatable failover drill.",
     img: "/p4.svg",
     category: "Serverless & Cloud Architecture",
     architectureBadge: "AWS Lambda + EventBridge + SQS + DynamoDB",
-    iconLists: ["AWS", "Python", "Terraform", "GitHub Actions", "MySQL"],
+    iconLists: ["AWS", "Python", "Terraform", "GitHub Actions"],
     link: "https://github.com/Arunagiri17/aws-serverless-event-driven-dr",
     github: "https://github.com/Arunagiri17/aws-serverless-event-driven-dr",
-    metrics: "RPO < 5 mins • RTO < 15 mins • 70% Cost Efficiency vs Idle EC2 Provisioning",
+    metrics: "25 s failover in local drills • No replicated order lost",
     highlights: [
-      "Architected decoupling of traffic spikes using Amazon SQS dead-letter queues (DLQ) and EventBridge schema registry.",
+      "Architected decoupling of traffic spikes using Amazon SQS dead-letter queues (DLQ) and an EventBridge event bus.",
       "Automated cross-region S3 replication with KMS customer-managed keys (CMK) and versioning safeguards.",
-      "Packaged and deployed 100% of the serverless architecture through Terraform with environment parameterization (dev/stage/prod).",
+      "Defined 100% of the serverless architecture in Terraform, verified against a local AWS emulator.",
     ],
   },
 ];

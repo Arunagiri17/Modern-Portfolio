@@ -70,7 +70,7 @@ Results-driven DevOps & Cloud Platform Engineer and **AWS Certified Solutions Ar
 *AWS Lambda | Amazon EventBridge | Amazon SQS FIFO | DynamoDB Global Tables | S3 CRR*
 - Architected an asynchronous event-driven data pipeline decoupling microservices using Amazon EventBridge and SQS FIFO dead-letter queues.
 - Configured automated cross-region replication (CRR) with AWS KMS envelope encryption for Amazon S3 and multi-region DynamoDB Global Tables.
-- Developed an automated Python/Boto3 disaster recovery drill script, validating Recovery Point Objective (RPO < 5 mins) and Recovery Time Objective (RTO < 15 mins).
+- Developed an automated Python/Boto3 disaster recovery drill against a local AWS emulator: with the primary region killed under load, traffic failed over in 25 seconds and no replicated order was lost.
 
 ---
 
