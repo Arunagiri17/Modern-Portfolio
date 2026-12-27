@@ -189,6 +189,10 @@
       color: #0f172a;
     }
 
+    a.item-title {
+      text-decoration: none;
+    }
+
     .item-company {
       font-weight: 700;
     }
@@ -238,6 +242,7 @@
         padding: 10px 20px;
         box-shadow: none;
         max-width: 100%;
+        min-height: 0;
         margin: 0;
       }
 
@@ -321,7 +326,7 @@
         </div>
         <div class="skill-cat">
           <div class="skill-title">Scripting &amp; Full Stack</div>
-          <div class="skill-list">PYTHON (FASTAPI) | BASH / LINUX | TYPESCRIPT | REACT | NEXT.JS | MYSQL</div>
+          <div class="skill-list">PYTHON (FASTAPI) | BASH / LINUX | TYPESCRIPT | REACT | NEXT.JS | MYSQL | POSTGRESQL</div>
         </div>
 
         <h2 class="section-title">COURSEWORK</h2>
@@ -380,37 +385,36 @@
 
         <div class="exp-item">
           <div class="item-header">
-            <span class="item-title">Multi-Region AWS EKS Cluster 🔗</span> : <span class="project-tech">Terraform |
+            <a class="item-title" href="https://medtrack.arunagiri.dev" target="_blank">MedTrack: Hospital Equipment
+              Tracker 🔗</a> : <span class="project-tech">Next.js | FastAPI | PostgreSQL | AWS Lambda | Terraform</span>
+          </div>
+          <ul class="bullets">
+            <li>Built and deployed a live full-stack app (<strong>medtrack.arunagiri.dev</strong>) for tracking device
+              calibration, breakdowns and repairs by QR code, with role-based access and an audit history.</li>
+            <li>Automated releases with <strong>GitHub Actions</strong>: security scans, API tests, browser tests on
+              staging, manual approval, and automatic API rollback if a health check fails.</li>
+            <li>Provisioned Lambda, CloudFront and IAM with <strong>Terraform</strong> through an approval-gated
+              pipeline, using OIDC so no AWS keys are stored in GitHub.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="item-header">
+            <a class="item-title" href="https://github.com/Arunagiri17/aws-eks-terraform-gitops" target="_blank">Multi-AZ AWS EKS Cluster 🔗</a> : <span class="project-tech">Terraform |
               Kubernetes | ArgoCD | Helm</span>
           </div>
           <ul class="bullets">
-            <li>Provisioned a highly available, multi-AZ Kubernetes cluster on AWS using modular
-              <strong>Terraform</strong> with S3 remote state and DynamoDB locks.
-            </li>
+            <li>Built a multi-AZ Kubernetes cluster design for AWS in modular <strong>Terraform</strong> with S3 remote
+              state and DynamoDB locks.</li>
             <li>Configured <strong>ArgoCD</strong> GitOps continuous delivery, AWS ALB Ingress Controller, external-dns,
-              and IRSA (IAM Roles for Service Accounts) for zero-trust security.</li>
-            <li>Reduced compute expenses by 45% using Spot instance auto-scaling worker nodes while ensuring 99.99%
-              service availability.</li>
+              and IRSA (IAM Roles for Service Accounts) for least-privilege access.</li>
+            <li>Combined Spot and On-Demand worker nodes with auto-scaling to lower compute cost.</li>
           </ul>
         </div>
 
         <div class="exp-item">
           <div class="item-header">
-            <span class="item-title">Enterprise DevSecOps Pipeline 🔗</span> : <span class="project-tech">GitHub Actions
-              | Trivy | SonarQube | AWS ECS</span>
-          </div>
-          <ul class="bullets">
-            <li>Architected an automated zero-trust CI/CD pipeline integrating <strong>SonarQube SAST</strong> and
-              <strong>Trivy</strong> container vulnerability scans to block critical CVEs prior to registry upload.
-            </li>
-            <li>Defined blue/green deployment to serverless <strong>AWS ECS Fargate</strong> in Terraform with AWS
-              CodeDeploy, and cut image build time from 13 to 1.8 seconds with layer caching.</li>
-          </ul>
-        </div>
-
-        <div class="exp-item">
-          <div class="item-header">
-            <span class="item-title">Microservices Observability Suite 🔗</span> : <span class="project-tech">Prometheus
+            <a class="item-title" href="https://github.com/Arunagiri17/cloud-microservices-observability" target="_blank">Microservices Observability Suite 🔗</a> : <span class="project-tech">Prometheus
               | Grafana | Loki | Python</span>
           </div>
           <ul class="bullets">
@@ -425,7 +429,7 @@
 
         <div class="exp-item">
           <div class="item-header">
-            <span class="item-title">Serverless Event-Driven Platform &amp; DR 🔗</span> : <span
+            <a class="item-title" href="https://github.com/Arunagiri17/aws-serverless-event-driven-dr" target="_blank">Serverless Event-Driven Platform &amp; DR 🔗</a> : <span
               class="project-tech">AWS Lambda | EventBridge | SQS | DynamoDB</span>
           </div>
           <ul class="bullets">

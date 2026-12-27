@@ -1,7 +1,7 @@
 # Arunagiri K
 **DevOps & Cloud Engineer | AWS Certified Solutions Architect**  
 arunagiri1706@gmail.com | Tirupur, Tamil Nadu, India  
-[Portfolio](https://github.com/Arunagiri17) | [LinkedIn](https://www.linkedin.com/in/arunagiri17/) | [GitHub](https://github.com/Arunagiri17)
+[Portfolio](https://arunagiri.dev) | [LinkedIn](https://www.linkedin.com/in/arunagiri17/) | [GitHub](https://github.com/Arunagiri17)
 
 ---
 
@@ -22,7 +22,7 @@ Results-driven DevOps & Cloud Platform Engineer and **AWS Certified Solutions Ar
 - **Containerization & Orchestration:** Docker (Multi-stage builds, Rootless containers), Kubernetes (EKS, Pods, Services, Ingress, HPA, IRSA), ArgoCD (GitOps).
 - **CI/CD & DevSecOps:** GitHub Actions, Jenkins, SonarQube (SAST), Aqua Security Trivy, GitGuardian, HashiCorp Vault.
 - **Monitoring & Observability:** Prometheus, Grafana (Golden Signals Dashboards), Loki, Grafana Alloy, Alertmanager, AWS CloudWatch.
-- **Development & Scripting:** Python (FastAPI, PyTest, Boto3 SDK), Bash/Shell Scripting, Linux Internals, TypeScript, JavaScript, React.js, Next.js, MySQL.
+- **Development & Scripting:** Python (FastAPI, PyTest, Boto3 SDK), Bash/Shell Scripting, Linux Internals, TypeScript, JavaScript, React.js, Next.js, MySQL, PostgreSQL.
 
 ---
 
@@ -43,21 +43,22 @@ Results-driven DevOps & Cloud Platform Engineer and **AWS Certified Solutions Ar
 
 ---
 
-## ENTERPRISE CLOUD & DEVOPS PROJECTS
+## FULL-STACK, CLOUD & DEVOPS PROJECTS
 
-### **Multi-Region AWS EKS Cluster with Terraform & ArgoCD GitOps**  
+### **MedTrack: Full-Stack Hospital Equipment Tracker**  
+*Next.js | TypeScript | FastAPI | PostgreSQL | AWS Lambda | CloudFront | Terraform | GitHub Actions*  
+[Live demo](https://medtrack.arunagiri.dev) | [Code](https://github.com/Arunagiri17/medtrack)
+- Built and deployed a live full-stack application for tracking medical device calibration, breakdowns and repairs by QR code, with role-based access for ward staff, technicians and admins and an audit history for every device.
+- Automated releases with GitHub Actions: Trivy and Gitleaks scans, API and Playwright browser tests, a staging release, manual approval, and automatic API rollback if a health check fails.
+- Provisioned Lambda, CloudFront, EventBridge Scheduler and IAM with Terraform through a separate pipeline that plans each change and applies it after approval.
+- Used GitHub OIDC for short-lived AWS access, so no AWS keys are stored in GitHub, and kept database credentials in SSM Parameter Store.
+
+### **Multi-AZ AWS EKS Cluster with Terraform & ArgoCD GitOps**  
 *AWS (EKS, VPC, ALB, Route 53) | Terraform | Kubernetes | ArgoCD | Helm | Spot Instances*
-- Provisioned a production-ready, multi-AZ Kubernetes cluster on AWS using modular Terraform with S3 remote state and DynamoDB locking.
+- Built a multi-AZ Kubernetes cluster design for AWS in modular Terraform with S3 remote state and DynamoDB locking.
 - Configured IAM Roles for Service Accounts (IRSA), eliminating long-lived credentials and ensuring zero-trust pod security.
 - Deployed ArgoCD to enforce declarative GitOps continuous delivery with automated reconciliation, self-healing, and rollback mechanisms.
-- Implemented mixed instance node groups combining On-Demand and AWS Spot instances, cutting monthly compute expenditure by 45% while maintaining 99.99% availability.
-
-### **Enterprise DevSecOps Pipeline with SonarQube, Trivy & AWS ECS Fargate**  
-*GitHub Actions | AWS ECS (Fargate) | Amazon ECR | SonarQube | Trivy | CodeDeploy*
-- Engineered an automated zero-trust DevSecOps pipeline triggered via GitHub Actions on PRs and commits.
-- Integrated SonarQube static code quality gates and Trivy container vulnerability scanning, blocking any build containing fixable High or Critical CVEs; the pipeline blocked 7 of 7 deliberately planted problems.
-- Configured Amazon ECR image tagging with Git commit SHAs and implemented Docker layer caching, reducing image build time from 13 seconds to 1.8 seconds.
-- Defined blue/green deployment to AWS ECS Fargate in Terraform, using AWS CodeDeploy with automatic rollback on 5xx alarms.
+- Combined On-Demand and Spot node groups with auto-scaling to lower compute cost.
 
 ### **Microservices Observability & Monitoring Platform**  
 *Prometheus | Grafana | Loki | Grafana Alloy | Alertmanager | Python | OpenTelemetry*

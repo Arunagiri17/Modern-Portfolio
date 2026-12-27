@@ -4,7 +4,7 @@ import { projects } from "@/data";
 import React, { useState } from "react";
 import { PinContainer } from "./UI/3d-pin";
 import { FaLocationArrow, FaGithub, FaCheck, FaServer, FaGears } from "react-icons/fa6";
-import { SiAmazonaws, SiTerraform, SiKubernetes, SiDocker, SiGithubactions, SiPrometheus, SiGrafana, SiPython, SiArgo, SiLinux } from "react-icons/si";
+import { SiAmazonaws, SiTerraform, SiKubernetes, SiDocker, SiGithubactions, SiPrometheus, SiGrafana, SiPython, SiArgo, SiLinux, SiNextdotjs, SiTypescript, SiFastapi, SiPostgresql } from "react-icons/si";
 
 // Map icon names to React Icon components
 const renderTechIcon = (name: string) => {
@@ -29,6 +29,14 @@ const renderTechIcon = (name: string) => {
       return <SiPython className="text-[#3776AB]" title="Python" />;
     case "linux":
       return <SiLinux className="text-[#FCC624]" title="Linux" />;
+    case "next.js":
+      return <SiNextdotjs className="text-white" title="Next.js" />;
+    case "typescript":
+      return <SiTypescript className="text-[#3178C6]" title="TypeScript" />;
+    case "fastapi":
+      return <SiFastapi className="text-[#009688]" title="FastAPI" />;
+    case "postgresql":
+      return <SiPostgresql className="text-[#4169E1]" title="PostgreSQL" />;
     default:
       return <FaServer className="text-purple" title={name} />;
   }
@@ -41,19 +49,19 @@ const RecentProjects = () => {
     <section className="py-20 relative z-10" id="projects">
       <div className="text-center mb-12">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-purple/40 bg-purple/10 text-purple text-xs font-semibold uppercase tracking-wider mb-3">
-          <FaGears className="text-sm" /> Enterprise Architectures
+          <FaGears className="text-sm" /> Projects
         </div>
         <h1 className="heading">
-          Featured <span className="text-purple">Cloud &amp; DevOps Projects</span>
+          <span className="text-purple">Full-Stack &amp; Cloud</span> Projects
         </h1>
         <p className="text-white-200 text-sm md:text-base max-w-2xl mx-auto mt-3">
-          Engineered for high scalability, zero-downtime reliability, and cost-effective automation on AWS. These projects showcase real-world infrastructure and DevSecOps capabilities.
+          A live full-stack app on AWS, plus infrastructure, observability and disaster recovery projects. The code for each one is on GitHub.
         </p>
       </div>
 
-      <div className="flex flex-wrap items-center justify-center p-4 gap-x-16 gap-y-12 mt-6">
+      <div className="flex flex-wrap items-center justify-center p-4 gap-x-16 gap-y-12 mt-10">
         {projects.map((project) => {
-          const { id, title, des, img, category, architectureBadge, metrics, highlights, iconLists, link, github } = project;
+          const { id, title, des, img, category, architectureBadge, metrics, highlights, iconLists, link, live, screenshot, github } = project;
           return (
             <div
               key={id}
@@ -74,8 +82,20 @@ const RecentProjects = () => {
 
                   {/* Project Title */}
                   <h3 className="font-bold lg:text-xl md:text-lg text-base text-white line-clamp-2 leading-snug mb-2">
-                    {title}
+                    <a href={link} target="_blank" rel="noopener noreferrer" className="hover:text-purple transition-colors">
+                      {title}
+                    </a>
                   </h3>
+
+                  {screenshot && (
+                    <img
+                      src={screenshot}
+                      alt={`${title} screenshot`}
+                      width={1200}
+                      height={630}
+                      className="w-full h-36 sm:h-44 object-cover object-[center_35%] rounded-lg border border-white/[0.1] mt-1 mb-1"
+                    />
+                  )}
 
                   {/* Impact Metrics Banner */}
                   <div className="my-2 p-2 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-medium flex items-center gap-1.5">
@@ -102,7 +122,7 @@ const RecentProjects = () => {
                   </div>
 
                   {/* Tech Stack Icons & Action Links */}
-                  <div className="flex items-center justify-between pt-3 border-t border-white/[0.08]">
+                  <div className="flex flex-wrap items-center justify-between gap-y-3 pt-3 border-t border-white/[0.08]">
                     <div className="flex items-center gap-2">
                       {iconLists.map((iconName: string, index: number) => (
                         <div
@@ -115,13 +135,22 @@ const RecentProjects = () => {
                       ))}
                     </div>
 
-                    <div className="flex items-center gap-3">
+                    <div className="flex items-center gap-3 whitespace-nowrap">
+                      {live && (
+                        <a
+                          href={live}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs text-emerald-300 hover:text-white transition-colors font-semibold whitespace-nowrap"
+                        >
+                          Live demo
+                        </a>
+                      )}
                       <a
                         href={github}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center text-xs text-purple hover:text-white transition-colors gap-1.5 font-semibold"
-                        onClick={(e) => e.stopPropagation()}
                       >
                         <FaGithub className="text-sm" />
                         <span>Specs &amp; Code</span>

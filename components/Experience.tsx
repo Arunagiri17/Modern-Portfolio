@@ -8,13 +8,13 @@ const Experience = () => {
     <section className="py-20 relative z-10" id="experience">
       <div className="text-center mb-12">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-purple/40 bg-purple/10 text-purple text-xs font-semibold uppercase tracking-wider mb-3">
-          <FaBriefcase className="text-sm" /> Career Trajectory
+          <FaBriefcase className="text-sm" /> Career
         </div>
         <h1 className="heading">
-          Professional <span className="text-purple">Experience &amp; Foundation</span>
+          Professional <span className="text-purple">Experience &amp; Education</span>
         </h1>
         <p className="text-white-200 text-sm md:text-base max-w-2xl mx-auto mt-3">
-          Demonstrated track record of delivering resilient backend systems, modern web apps, and automated cloud deployments.
+          Where I have built backend systems, web apps and automated cloud deployments.
         </p>
       </div>
 

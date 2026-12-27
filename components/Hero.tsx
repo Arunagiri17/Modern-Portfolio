@@ -59,15 +59,15 @@ const Hero = () => {
                 position="right"
               />
             </a>
-            {/* <a
+            <a
               href="/resume.html"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex h-12 items-center justify-center rounded-lg border border-slate-700 bg-[linear-gradient(110deg,#000103,45%,#1e2640,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-200 transition-colors hover:text-white hover:border-slate-500 text-sm gap-2 shadow-sm"
             >
               <FaFileAlt className="text-purple" />
-              <span>DevOps Resume</span>
-            </a> */}
+              <span>View Resume</span>
+            </a>
             <a
               href="#certification"
               className="inline-flex h-12 items-center justify-center rounded-lg border border-white/[0.15] bg-black/40 px-5 font-medium text-slate-300 transition-colors hover:text-white hover:border-amber-400/50 text-sm gap-2"
@@ -88,12 +88,12 @@ const Hero = () => {
               <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Production Exp.</span>
             </div>
             <div className="flex flex-col items-center justify-center text-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-white whitespace-nowrap">4+</span>
+              <span className="text-2xl md:text-3xl font-extrabold text-white whitespace-nowrap">4</span>
               <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Cloud Projects</span>
             </div>
             <div className="flex flex-col items-center justify-center text-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-emerald-400 whitespace-nowrap">99.99%</span>
-              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Reliability Mindset</span>
+              <span className="text-2xl md:text-3xl font-extrabold text-emerald-400 whitespace-nowrap">1 Live</span>
+              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">App on AWS</span>
             </div>
           </div>
 

@@ -9,10 +9,10 @@ const Footer = () => {
     <footer className="w-full mb-12 pt-16 pb-10 relative z-10" id="contact">
       <div className="flex flex-col items-center text-center">
         <h1 className="heading lg:max-w-[55vw]">
-          Ready to elevate your <span className="text-purple">cloud reliability &amp; deployment velocity?</span>
+          Open to <span className="text-purple">DevOps &amp; Cloud Engineer</span> roles
         </h1>
         <p className="text-white-200 md:mt-6 my-4 max-w-xl text-sm md:text-base leading-relaxed">
-          I am actively seeking DevOps / Cloud Engineer opportunities. Whether you need resilient AWS architectures, zero-downtime CI/CD pipelines, or Kubernetes container orchestration, let&apos;s build together.
+          I build and run applications on AWS, from the code to the pipeline that ships it. If your team is hiring, I&apos;d like to hear from you.
         </p>
 
         {/* Contact Badges */}
