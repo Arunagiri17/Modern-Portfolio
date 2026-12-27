@@ -7,7 +7,6 @@ import {
   useMotionValueEvent,
 } from "framer-motion";
 import { cn } from "@/utils/cn";
-import Link from "next/link";
 
 export const FloatingNav = ({
   navItems,
@@ -59,7 +58,7 @@ export const FloatingNav = ({
         )}
       >
         {navItems.map((navItem, idx) => (
-          <Link
+          <a
             key={`link=${idx}`}
             href={navItem.link}
             className={cn(
@@ -68,7 +67,7 @@ export const FloatingNav = ({
             )}
           >
             <span className="text-sm !cursor-pointer">{navItem.name}</span>
-          </Link>
+          </a>
         ))}
         
       </motion.nav>
