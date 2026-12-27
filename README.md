@@ -13,56 +13,41 @@ Welcome to the repository for **Arunagiri K's** professional portfolio website. 
 
 ---
 
-## 📁 Repository Structure & Key Documents
+## 📁 What is where
 
-| Document | Description |
+| Path | Description |
 | :--- | :--- |
-| **[`SERVER_SETUP.md`](./SERVER_SETUP.md)** | **Complete step-by-step server guide** for setting up Ubuntu, DNS for `arunagiri.dev`, GitHub Self-Hosted Runner systemd service, Docker, and Let's Encrypt SSL. |
-| **[`DEVOPS_PROJECTS_ROADMAP.md`](./DEVOPS_PROJECTS_ROADMAP.md)** | **Comprehensive implementation guide** with architectural diagrams (Mermaid), Terraform code, GitHub Actions workflows, cost-optimization tips, and interview defense questions for all 4 enterprise cloud projects. |
-| **[`RESUME_DEVOPS.md`](./RESUME_DEVOPS.md)** | ATS-friendly Markdown resume refactored specifically for Cloud & DevOps Engineer roles. |
-| **[`public/resume.html`](./public/resume.html)** | Pixel-perfect, print-to-PDF ready 1-page resume matching Arunagiri's attached resume layout. |
-| **[`docker-compose.yml`](./docker-compose.yml)** | Multi-container production stack (Next.js 14 Standalone + Caddy Reverse Proxy with automated Let's Encrypt SSL). |
-| **[`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml)** | Production CI/CD workflow executing on self-hosted Ubuntu runner with container health check and automated prune. |
-| **[`data/index.ts`](./data/index.ts)** | Centralized portfolio data: projects, experience, skills categories, certification credentials. |
-| **[`components/Certification.tsx`](./components/Certification.tsx)** | High-impact AWS Certified Solutions Architect credentials showcase with 4 Well-Architected Framework pillars. |
-| **[`components/RecentProjects.tsx`](./components/RecentProjects.tsx)** | Featured cloud and infrastructure projects with interactive 3D pin cards and impact metrics. |
+| [`data/index.ts`](./data/index.ts) | Projects, experience, skills and certification text |
+| [`components/`](./components) | Page sections |
+| [`public/resume.html`](./public/resume.html) | One-page resume, also saved as [`Arunagiri_K_Resume.pdf`](./public/Arunagiri_K_Resume.pdf) |
+| [`RESUME_DEVOPS.md`](./RESUME_DEVOPS.md) | Resume in Markdown |
+| [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml) | Builds and publishes the site |
+
+After changing `resume.html`, open it in a browser, print it to PDF and replace the PDF file.
 
 ---
 
-## 🌐 Live Production Deployment
+## 🌐 Deployment
 
-- **Production Domain**: [https://arunagiri.dev](https://arunagiri.dev) (and `https://www.arunagiri.dev`)
-- **Hosting Environment**: Dedicated Ubuntu Linux Server (`ubuntu@arunagiri-dev`)
-- **CI/CD Orchestration**: GitHub Actions with persistent Self-Hosted Runner (Systemd)
-- **Container Runtime**: Docker & Docker Compose with multi-stage Alpine build
-- **SSL / TLS Termination**: Let's Encrypt (Automated ACME HTTP-01 challenge with auto-renewal via Caddy / Nginx)
-- **Deployment Strategy**: Automated rolling container swap on `git push` to `main` with health-check gating
+The site is a static Next.js export on **GitHub Pages** at [arunagiri.dev](https://arunagiri.dev). Every
+push to `prod` builds and publishes it with GitHub Actions.
 
-👉 **For the complete, copy-paste server setup guide, see [SERVER_SETUP.md](./SERVER_SETUP.md).**
+`SERVER_SETUP.md`, `docs/`, the Docker files, `Caddyfile` and `nginx/` are from an earlier self-hosted setup
+and are not used by the live site.
 
 ---
 
-## 🚀 Featured Cloud & DevOps Projects
+## 🚀 Featured Projects
 
-1. **[MedTrack](https://medtrack.arunagiri.dev): Full-Stack Hospital Equipment Tracker**: Live Next.js, FastAPI and PostgreSQL app on AWS Lambda, provisioned with Terraform and released through GitHub Actions with staging tests, manual approval and automatic API rollback ([code](https://github.com/Arunagiri17/medtrack)).
-2. **Multi-AZ AWS EKS Cluster with Terraform & ArgoCD GitOps**: Multi-AZ Kubernetes design for AWS in modular Terraform with ArgoCD GitOps, AWS ALB Ingress, and Spot and On-Demand worker nodes.
-3. **Microservices Observability & Monitoring Platform**: End-to-end telemetry stack with Prometheus, Grafana, Loki, Grafana Alloy, and Alertmanager monitoring the 4 Golden Signals of SRE, with alerts in under 60 s in fault-injection drills.
-4. **Serverless Event-Driven Data Platform & Automated Disaster Recovery**: Asynchronous event processing on AWS (API Gateway, Lambda, EventBridge, SQS FIFO, DynamoDB) with automated cross-region S3 disaster recovery (25 s failover in local drills, no replicated order lost).
-
-*For step-by-step blueprints, see [DEVOPS_PROJECTS_ROADMAP.md](./DEVOPS_PROJECTS_ROADMAP.md).*
+1. **[MedTrack](https://medtrack.arunagiri.dev)**: Live hospital equipment tracker built with Next.js, FastAPI and PostgreSQL on AWS Lambda, provisioned with Terraform and released through GitHub Actions with staging tests, manual approval and automatic API rollback ([code](https://github.com/Arunagiri17/medtrack)).
+2. **[Microservices Observability](https://github.com/Arunagiri17/cloud-microservices-observability)**: Metrics, logs, traces and alerts with Prometheus, Grafana, Loki and Jaeger. Alerts arrived in under 60 s in local drills.
+3. **[Serverless Disaster Recovery](https://github.com/Arunagiri17/aws-serverless-event-driven-dr)**: Two-region order API in Terraform, tested on a local AWS emulator with a 25 s failover.
 
 ---
 
-## 🛠️ Tech Stack & Production Architecture
+## 🛠️ Tech Stack
 
-- **Framework**: Next.js 14 (App Router) & React 18 (Standalone output)
-- **Styling**: Tailwind CSS & Framer Motion
-- **UI Components**: Aceternity UI, 3D Pin, Spotlight, Moving Borders, Infinite Moving Cards
-- **Icons**: React Icons (Simple Icons & FontAwesome 6)
-- **Reverse Proxy**: Caddy (HTTP/3, Auto HTTPS) / Nginx
-- **SSL Provider**: Let's Encrypt (Automated ACME TLS)
-- **Containerization**: Docker Multi-Stage build (Alpine Linux runner, non-root user)
-- **CI/CD Engine**: GitHub Actions Self-Hosted Runner (Systemd Daemon)
+Next.js 14, React 18, TypeScript, Tailwind CSS, Framer Motion and React Icons.
 
 ---
 

@@ -1,18 +1,15 @@
 import { workExperience } from "@/data";
 import React from "react";
 import { Button } from "./UI/Moving-Borders";
-import { FaBriefcase, FaCalendarAlt, FaCheckCircle } from "react-icons/fa";
+import { FaCalendarAlt } from "react-icons/fa";
 
 const Experience = () => {
   return (
-    <section className="py-20 relative z-10" id="experience">
+    <section className="py-12 md:py-20 relative z-10" id="experience">
       <div className="text-center mb-12">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-purple/40 bg-purple/10 text-purple text-xs font-semibold uppercase tracking-wider mb-3">
-          <FaBriefcase className="text-sm" /> Career
-        </div>
-        <h1 className="heading">
+        <h2 className="heading">
           Professional <span className="text-purple">Experience &amp; Education</span>
-        </h1>
+        </h2>
         <p className="text-white-200 text-sm md:text-base max-w-2xl mx-auto mt-3">
           Where I have built backend systems, web apps and automated cloud deployments.
         </p>
@@ -44,7 +41,7 @@ const Experience = () => {
               </div>
 
               {/* Description */}
-              <p className="text-neutral-300 text-xs md:text-sm font-normal leading-relaxed mb-4">
+              <p className="text-neutral-300 text-sm md:text-base font-normal leading-relaxed mb-4">
                 {card.desc}
               </p>
 

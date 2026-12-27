@@ -28,16 +28,16 @@ Results-driven DevOps & Cloud Platform Engineer and **AWS Certified Solutions Ar
 
 ## PROFESSIONAL EXPERIENCE
 
-### **U2 Breakthrough Technology** | *Full Stack & Cloud Infrastructure Developer*
+### **U2 Breakthrough Technology** | *Full Stack & Cloud Developer*
 *Apr 2024 – Present | Coimbatore, Tamil Nadu*
 - Spearheaded web application development with React and Next.js while leading automated deployment workflows on AWS.
-- Containerized frontend and backend services using Docker multi-stage builds, reducing image footprint by 40% and standardizing dev/prod parity.
-- Constructed automated GitHub Actions CI/CD pipelines for testing, linting, and staging deployments, cutting manual deployment overhead by 50%.
+- Containerized frontend and backend services using Docker multi-stage builds, keeping images small and standardizing dev/prod parity.
+- Constructed automated GitHub Actions CI/CD pipelines for testing, linting, and staging deployments, replacing manual deployment steps.
 - Troubleshot complex production technical incidents, resolving latency bottlenecks and increasing overall service reliability and uptime.
 
-### **Seyyone Software Solutions** | *Full Stack Developer & Backend Architect*
+### **Seyyone Software Solutions** | *Full Stack Developer*
 *Oct 2023 – Mar 2024 | Coimbatore, Tamil Nadu*
-- Architected high-throughput backend services and server-side REST APIs using Python (FastAPI), resulting in a 30% improvement in system efficiency and reducing API error rates by 15%.
+- Built backend services and REST APIs using Python (FastAPI).
 - Designed and optimized normalized MySQL databases, profiling complex queries, implementing indexing strategies, and guaranteeing data integrity.
 - Automated API test suites and integrated automated health probe endpoints to support continuous monitoring and zero-downtime rollouts.
 

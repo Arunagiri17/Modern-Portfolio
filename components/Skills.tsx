@@ -3,20 +3,16 @@
 import React from "react";
 import { InfiniteMovingCards } from "./UI/InfiniteMovingCards";
 import { skills, skillsCategories } from "@/data";
-import { FaTools, FaCheck } from "react-icons/fa";
 
 const Skills = () => {
   return (
-    <section className="py-20 relative z-10" id="skills">
+    <section className="py-12 md:py-20 relative z-10" id="skills">
       <div className="text-center mb-12">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-purple/40 bg-purple/10 text-purple text-xs font-semibold uppercase tracking-wider mb-3">
-          <FaTools className="text-sm" /> Technical Toolchain
-        </div>
-        <h1 className="heading">
-          Technical Skills &amp; <span className="text-purple">Competencies</span>
-        </h1>
+        <h2 className="heading">
+          Technical <span className="text-purple">Skills</span>
+        </h2>
         <p className="text-white-200 text-sm md:text-base max-w-2xl mx-auto mt-3">
-          A blend of modern cloud infrastructure engineering, automation tooling, and full-stack software development expertise.
+          What I use to build, ship and run applications.
         </p>
       </div>
 
@@ -26,7 +22,7 @@ const Skills = () => {
       </div>
 
       {/* Structured Category Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
         {skillsCategories.map((cat, idx) => (
           <div
             key={idx}
@@ -34,24 +30,18 @@ const Skills = () => {
           >
             <div>
               <div className="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-white/[0.08]">
-                <h3 className="font-bold text-base text-white">{cat.category}</h3>
-                <span className="text-[10px] font-bold uppercase tracking-wider text-purple px-2 py-0.5 rounded bg-purple/10 border border-purple/20">
-                  Domain
-                </span>
+                <h3 className="font-bold text-lg text-white">{cat.category}</h3>
               </div>
 
               <div className="space-y-3.5">
                 {cat.items.map((skill, sIdx) => (
                   <div key={sIdx} className="group">
                     <div className="flex items-center justify-between mb-1">
-                      <span className="text-xs font-semibold text-neutral-200 group-hover:text-white transition-colors">
+                      <span className="text-sm font-semibold text-neutral-100 group-hover:text-white transition-colors">
                         {skill.name}
                       </span>
-                      <span className="text-[10px] font-medium text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded">
-                        {skill.level}
-                      </span>
                     </div>
-                    <p className="text-[11px] text-neutral-400 leading-tight">
+                    <p className="text-sm text-neutral-400 leading-relaxed">
                       {skill.desc}
                     </p>
                   </div>

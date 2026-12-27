@@ -1,14 +1,13 @@
 import React from "react";
-import { Spotlight } from "./UI/Spotlight";
-import { TextGenerateEffect } from "./UI/TextGenerateEffect";
-import MagicButton from "./UI/MagicButton";
+import { FaFileAlt } from "react-icons/fa";
 import { FaLocationArrow } from "react-icons/fa6";
-import { FaFileAlt, FaCloud, FaAws, FaShieldAlt } from "react-icons/fa";
 import { SiAmazonaws } from "react-icons/si";
+import MagicButton from "./UI/MagicButton";
+import { Spotlight } from "./UI/Spotlight";
 
 const Hero = () => {
   return (
-    <div className="pb-16 pt-8 sm:pt-20 relative" id="about">
+    <div className="pb-10 pt-16 sm:pt-24 relative" id="about">
       <div>
         <Spotlight
           className="-top-40 -left-10 md:-left-32 md:-top-20 h-screen"
@@ -28,33 +27,28 @@ const Hero = () => {
       <div className="flex justify-center relative mt-4 sm:mt-6 mb-12 z-10">
         <div className="max-w-[89vw] md:max-w-3xl lg:max-w-[70vw] flex flex-col items-center justify-center text-center">
 
-          {/* AWS Certification Ribbon */}
-          <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-amber-500/40 bg-amber-500/10 backdrop-blur-md mb-6 hover:border-amber-400 transition-all cursor-pointer">
-            <SiAmazonaws className="text-xl text-[#FF9900]" />
-            <span className="text-xs md:text-sm font-semibold text-amber-200 tracking-wide">
-              AWS Certified Solutions Architect – Associate
-            </span>
-            <span className="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          </div>
+          <a
+            href="#certification"
+            className="mb-8 inline-flex items-center gap-2.5 rounded-full border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-xs font-semibold text-amber-200 transition-colors hover:border-amber-400 md:text-sm"
+          >
+            <SiAmazonaws className="text-xl text-[#FF9900]" aria-hidden />
+            AWS Certified Solutions Architect – Associate
+          </a>
 
-          <h2 className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-lg mb-2">
-            Cloud Architecture • Infrastructure as Code • DevSecOps
-          </h2>
+          <h1 className="font-extrabold leading-tight">
+            <span className="block text-5xl text-white sm:text-6xl lg:text-8xl">Arunagiri K</span>
+            <span className="mt-3 block text-2xl text-purple sm:text-4xl lg:text-5xl">DevOps &amp; Cloud Engineer</span>
+          </h1>
 
-          <TextGenerateEffect
-            className="text-center text-[32px] sm:text-[40px] md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4"
-            words="Automating Resilient Cloud Infrastructure with Full-Stack Engineering Depth"
-          />
-
-          <p className="text-center md:tracking-wide mb-8 text-sm md:text-base lg:text-lg text-neutral-300 max-w-3xl leading-relaxed">
-            Hi, I&apos;m <span className="text-white font-bold">Arunagiri K</span>. A Cloud &amp; DevOps Engineer with 3+ years of production full-stack background (Python, FastAPI, React, MySQL). I bridge the gap between application code and cloud platforms — architecting secure, cost-optimized, and self-healing systems on AWS with Terraform, Kubernetes, and automated CI/CD pipelines.
+          <p className="mb-8 mt-6 max-w-2xl leading-relaxed text-neutral-300 lg:text-lg">
+            I build applications and the AWS platforms they run on. 3+ years of full-stack work with React, Next.js, Python, FastAPI and MySQL, now focused on Terraform, containers and CI/CD.
           </p>
 
           {/* Action Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-4 mt-2">
             <a href="#projects" className="inline-flex">
               <MagicButton
-                title="Explore Cloud Projects"
+                title="See my projects"
                 icon={<FaLocationArrow />}
                 position="right"
               />
@@ -68,17 +62,10 @@ const Hero = () => {
               <FaFileAlt className="text-purple" />
               <span>View Resume</span>
             </a>
-            <a
-              href="#certification"
-              className="inline-flex h-12 items-center justify-center rounded-lg border border-white/[0.15] bg-black/40 px-5 font-medium text-slate-300 transition-colors hover:text-white hover:border-amber-400/50 text-sm gap-2"
-            >
-              <FaShieldAlt className="text-amber-400" />
-              <span>AWS Credentials</span>
-            </a>
           </div>
 
           {/* Quick Metrics Bar */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 mt-14 pt-8 border-t border-white/[0.1] w-full max-w-4xl">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 mt-12 pt-8 border-t border-white/[0.1] w-full max-w-4xl">
             <div className="flex flex-col items-center justify-center text-center">
               <span className="text-2xl md:text-3xl font-extrabold text-white whitespace-nowrap">AWS SAA</span>
               <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Certified Architect</span>
@@ -88,8 +75,8 @@ const Hero = () => {
               <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Production Exp.</span>
             </div>
             <div className="flex flex-col items-center justify-center text-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-white whitespace-nowrap">4</span>
-              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Cloud Projects</span>
+              <span className="text-2xl md:text-3xl font-extrabold text-white whitespace-nowrap">3</span>
+              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Projects</span>
             </div>
             <div className="flex flex-col items-center justify-center text-center">
               <span className="text-2xl md:text-3xl font-extrabold text-emerald-400 whitespace-nowrap">1 Live</span>

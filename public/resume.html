@@ -26,6 +26,8 @@
       max-width: 850px;
       margin: 20px auto 10px auto;
       display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
       justify-content: space-between;
       align-items: center;
       padding: 10px 20px;
@@ -227,6 +229,20 @@
       font-weight: 600;
     }
 
+    @media screen and (max-width: 640px) {
+      .resume-container {
+        padding: 24px 20px;
+      }
+
+      .content-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .right-col {
+        order: -1;
+      }
+    }
+
     @media print {
       body {
         background: #fff;
@@ -264,9 +280,9 @@
     <div>
       <strong>Arunagiri K</strong> &mdash; DevOps &amp; Cloud Engineer Resume
     </div>
-    <div style="display:flex; gap:10px;">
+    <div style="display:flex; flex-wrap:wrap; gap:10px;">
       <a href="/" style="background:#374151;">&larr; Back to Portfolio</a>
-      <button onclick="window.print()">🖨️ Print / Save to PDF</button>
+      <a href="/Arunagiri_K_Resume.pdf" download>Download PDF</a>
     </div>
   </div>
 
@@ -357,8 +373,8 @@
             <li>Created and optimized production web applications with <strong>React</strong> and
               <strong>Next.js</strong>, focusing on performance efficiency and cloud integration on AWS.
             </li>
-            <li>Dockerized microservices using multi-stage builds, reducing image sizes by 40% and cutting deployment
-              rollouts by 50% via automated <strong>GitHub Actions CI/CD</strong> pipelines.</li>
+            <li>Dockerized microservices using multi-stage builds to keep images small, and automated testing and
+              deployment with <strong>GitHub Actions CI/CD</strong> pipelines.</li>
             <li>Resolved complex technical issues through debugging and troubleshooting, optimizing application
               stability, server latency, and production reliability.</li>
           </ul>
@@ -373,9 +389,8 @@
           <ul class="bullets">
             <li>Developed and maintained web applications using Angular and React, ensuring responsive design and
               optimal user experience.</li>
-            <li>Architected backend services and server-side logic with <strong>Python (FastAPI)</strong>, driving API
-              development and integration, resulting in a <strong>30% improvement in system efficiency</strong> and
-              reducing error rates by 15%.</li>
+            <li>Built backend services and REST APIs with <strong>Python (FastAPI)</strong> and integrated them with the
+              web applications.</li>
             <li>Designed and managed databases in <strong>MySQL</strong>, optimizing queries, creating indexes, and
               ensuring data integrity and security.</li>
           </ul>
@@ -400,7 +415,7 @@
 
         <div class="exp-item">
           <div class="item-header">
-            <a class="item-title" href="https://github.com/Arunagiri17/aws-eks-terraform-gitops" target="_blank">Multi-AZ AWS EKS Cluster 🔗</a> : <span class="project-tech">Terraform |
+            <span class="item-title">Multi-AZ AWS EKS Cluster</span> : <span class="project-tech">Terraform |
               Kubernetes | ArgoCD | Helm</span>
           </div>
           <ul class="bullets">

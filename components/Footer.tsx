@@ -8,9 +8,9 @@ const Footer = () => {
   return (
     <footer className="w-full mb-12 pt-16 pb-10 relative z-10" id="contact">
       <div className="flex flex-col items-center text-center">
-        <h1 className="heading lg:max-w-[55vw]">
+        <h2 className="heading lg:max-w-[55vw]">
           Open to <span className="text-purple">DevOps &amp; Cloud Engineer</span> roles
-        </h1>
+        </h2>
         <p className="text-white-200 md:mt-6 my-4 max-w-xl text-sm md:text-base leading-relaxed">
           I build and run applications on AWS, from the code to the pipeline that ships it. If your team is hiring, I&apos;d like to hear from you.
         </p>
