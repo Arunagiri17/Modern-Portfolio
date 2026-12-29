@@ -10,7 +10,7 @@ const Experience = () => {
         <h2 className="heading">
           Professional <span className="text-purple">Experience &amp; Education</span>
         </h2>
-        <p className="text-white-200 text-sm md:text-base max-w-2xl mx-auto mt-3">
+        <p className="text-body text-sm md:text-base max-w-2xl mx-auto mt-3">
           Where I have built backend systems, web apps and automated cloud deployments.
         </p>
       </div>
@@ -21,7 +21,7 @@ const Experience = () => {
             key={card.id}
             duration={Math.floor(Math.random() * 10000) + 12000}
             borderRadius="1.75rem"
-            className="flex-1 text-white border-neutral-200 dark:border-slate-800 bg-gradient-to-br from-[#070b24] to-[#040618]"
+            className="flex-1 text-ink border-line bg-gradient-to-br from-surface to-surface-tint"
           >
             <div className="flex flex-col p-6 md:p-8 w-full text-left">
               {/* Header: Company & Role */}
@@ -30,23 +30,23 @@ const Experience = () => {
                   <span className="text-xs font-bold uppercase tracking-wider text-purple">
                     {card.company}
                   </span>
-                  <h3 className="text-lg md:text-xl font-bold text-white mt-0.5">
+                  <h3 className="text-lg md:text-xl font-bold text-ink mt-0.5">
                     {card.title}
                   </h3>
                 </div>
-                <div className="inline-flex items-center gap-1.5 text-xs text-neutral-400 bg-black/40 px-2.5 py-1 rounded-full border border-white/[0.08] shrink-0">
-                  <FaCalendarAlt className="text-neutral-500 text-[10px]" />
+                <div className="inline-flex items-center gap-1.5 text-xs text-body bg-surface-soft px-2.5 py-1 rounded-full border border-line shrink-0">
+                  <FaCalendarAlt className="text-body text-[10px]" />
                   <span>{card.period}</span>
                 </div>
               </div>
 
               {/* Description */}
-              <p className="text-neutral-300 text-sm md:text-base font-normal leading-relaxed mb-4">
+              <p className="text-body text-sm md:text-base font-normal leading-relaxed mb-4">
                 {card.desc}
               </p>
 
               {/* Skills Tags */}
-              <div className="flex flex-wrap gap-1.5 mt-auto pt-3 border-t border-white/[0.08]">
+              <div className="flex flex-wrap gap-1.5 mt-auto pt-3 border-t border-line">
                 {card.skills?.map((skill: string, idx: number) => (
                   <span
                     key={idx}

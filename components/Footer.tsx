@@ -11,18 +11,18 @@ const Footer = () => {
         <h2 className="heading lg:max-w-[55vw]">
           Open to <span className="text-purple">DevOps &amp; Cloud Engineer</span> roles
         </h2>
-        <p className="text-white-200 md:mt-6 my-4 max-w-xl text-sm md:text-base leading-relaxed">
+        <p className="text-body md:mt-6 my-4 max-w-xl text-sm md:text-base leading-relaxed">
           I build and run applications on AWS, from the code to the pipeline that ships it. If your team is hiring, I&apos;d like to hear from you.
         </p>
 
         {/* Contact Badges */}
-        <div className="flex flex-wrap items-center justify-center gap-4 my-6 text-xs text-neutral-300">
-          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.1]">
+        <div className="flex flex-wrap items-center justify-center gap-4 my-6 text-xs text-body">
+          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface border border-line">
             <FaEnvelope className="text-purple" />
             <span>arunagiri1706@gmail.com</span>
           </div>
-          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.1]">
-            <FaMapMarkerAlt className="text-rose-400" />
+          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface border border-line">
+            <FaMapMarkerAlt className="text-danger" />
             <span>Tirupur, Tamil Nadu, India</span>
           </div>
         </div>
@@ -39,7 +39,7 @@ const Footer = () => {
             href="/resume.html"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex h-12 items-center justify-center rounded-lg border border-purple/40 bg-purple/10 px-6 font-medium text-white transition-colors hover:bg-purple/20 text-sm gap-2"
+            className="inline-flex h-12 items-center justify-center rounded-lg border border-purple/40 bg-purple/10 px-6 font-medium text-ink transition-colors hover:bg-purple/20 text-sm gap-2"
           >
             <FaFileAlt className="text-purple" />
             <span>View DevOps Resume</span>
@@ -47,16 +47,16 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className="flex mt-16 md:flex-row flex-col justify-between items-center border-t border-white/[0.08] pt-8">
-        <p className="md:text-sm text-xs text-neutral-400 font-normal">
-          © {new Date().getFullYear()} Arunagiri K • AWS Certified Solutions Architect &amp; DevOps Platform Engineer
+      <div className="flex mt-16 md:flex-row flex-col justify-between items-center border-t border-line pt-8">
+        <p className="md:text-sm text-xs text-body font-normal">
+          © {new Date().getFullYear()} Arunagiri K • Full Stack &amp; Cloud Engineer • AWS Certified Solutions Architect – Associate
         </p>
         <div className="flex items-center gap-3 mt-4 md:mt-0">
           <a
             href="https://github.com/Arunagiri17"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-10 h-10 flex justify-center items-center bg-black/60 rounded-xl border border-white/[0.12] hover:border-purple/60 hover:text-purple text-neutral-300 transition-all"
+            className="w-10 h-10 flex justify-center items-center bg-surface rounded-xl border border-line hover:border-purple/60 hover:text-purple text-body transition-all"
             title="GitHub"
           >
             <FaGithub className="text-lg" />
@@ -65,7 +65,7 @@ const Footer = () => {
             href="https://www.linkedin.com/in/arunagiri17/"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-10 h-10 flex justify-center items-center bg-black/60 rounded-xl border border-white/[0.12] hover:border-purple/60 hover:text-purple text-neutral-300 transition-all"
+            className="w-10 h-10 flex justify-center items-center bg-surface rounded-xl border border-line hover:border-purple/60 hover:text-purple text-body transition-all"
             title="LinkedIn"
           >
             <FaLinkedin className="text-lg" />
@@ -74,7 +74,7 @@ const Footer = () => {
             href="/resume.html"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-10 h-10 flex justify-center items-center bg-black/60 rounded-xl border border-white/[0.12] hover:border-purple/60 hover:text-purple text-neutral-300 transition-all"
+            className="w-10 h-10 flex justify-center items-center bg-surface rounded-xl border border-line hover:border-purple/60 hover:text-purple text-body transition-all"
             title="DevOps Resume"
           >
             <FaFileAlt className="text-base" />

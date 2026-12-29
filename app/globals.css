@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
+    --background: 250 100% 98.5%;
     --foreground: 240 10% 3.9%;
 
     --card: 0 0% 100%;
@@ -33,10 +33,33 @@
     --ring: 240 10% 3.9%;
 
     --radius: 0.5rem;
+
+    /* Theme colours, used through tailwind.config.ts and the journey scenes */
+    --c-purple: 109 40 217;
+    --c-on-accent: 255 255 255;
+    --c-ink: 15 23 42;
+    --c-body: 71 85 105;
+    --c-body-strong: 51 65 85;
+    --c-line: 226 232 240;
+    --c-line-strong: 203 213 225;
+    --c-surface: 255 255 255;
+    --c-surface-soft: 248 250 252;
+    --c-surface-tint: 245 243 255;
+    --c-badge: 255 251 235;
+    --c-warn: 146 64 14;
+    --c-ok: 4 120 87;
+    --c-danger: 190 18 60;
+    --c-info: 3 105 161;
+    --c-aws: 180 83 9;
+    --c-scene-line: 209 213 220;
+    --c-ok-soft: 236 253 245;
+    --c-danger-soft: 255 241 242;
+    --c-pulse: 254 205 211;
+    --c-track: 237 233 254;
   }
 
   .dark {
-    --background: 240 10% 3.9%;
+    --background: 233 100% 4.9%;
     --foreground: 0 0% 98%;
 
     --card: 240 10% 3.9%;
@@ -63,6 +86,29 @@
     --border: 240 3.7% 15.9%;
     --input: 240 3.7% 15.9%;
     --ring: 240 4.9% 83.9%;
+
+    /* Theme colours, used through tailwind.config.ts and the journey scenes */
+    --c-purple: 203 172 249;
+    --c-on-accent: 15 10 40;
+    --c-ink: 255 255 255;
+    --c-body: 200 202 214;
+    --c-body-strong: 229 231 240;
+    --c-line: 38 43 72;
+    --c-line-strong: 62 69 107;
+    --c-surface: 12 16 42;
+    --c-surface-soft: 6 9 30;
+    --c-surface-tint: 6 9 30;
+    --c-badge: 20 25 61;
+    --c-warn: 252 211 77;
+    --c-ok: 52 211 153;
+    --c-danger: 251 113 133;
+    --c-info: 125 211 252;
+    --c-aws: 255 153 0;
+    --c-scene-line: 58 64 98;
+    --c-ok-soft: 13 43 43;
+    --c-danger-soft: 59 16 32;
+    --c-pulse: 255 255 255;
+    --c-track: 27 33 80;
   }
 }
 

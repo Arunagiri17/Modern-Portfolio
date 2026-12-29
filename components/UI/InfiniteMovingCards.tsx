@@ -48,9 +48,9 @@ const getTechIcon = (iconName?: string) => {
     case "python":
       return <SiPython className="text-[#3776AB] text-2xl" />;
     case "linux":
-      return <SiLinux className="text-[#FCC624] text-2xl" />;
+      return <SiLinux className="text-ink text-2xl" />;
     case "nextjs":
-      return <SiNextdotjs className="text-white text-2xl" />;
+      return <SiNextdotjs className="text-ink text-2xl" />;
     case "react":
       return <SiReact className="text-[#61DAFB] text-2xl" />;
     case "fastapi":
@@ -152,14 +152,14 @@ export const InfiniteMovingCards = ({
           return (
             <li
               key={`${item.name}-${idx}`}
-              className="flex items-center gap-3 px-5 py-3 rounded-2xl border border-white/[0.1] bg-[#0c102a]/80 backdrop-blur-md shadow-lg shrink-0 hover:border-purple/50 transition-colors"
+              className="flex items-center gap-3 px-5 py-3 rounded-2xl border border-line bg-surface shadow-sm shrink-0 hover:border-purple/50 transition-colors"
             >
               {iconEl ? (
                 iconEl
               ) : item.img ? (
                 <img src={item.img} alt={item.name} className="w-6 h-6 object-contain" />
               ) : null}
-              <span className="text-sm font-semibold text-neutral-200">
+              <span className="text-sm font-semibold text-body-strong">
                 {item.name}
               </span>
             </li>

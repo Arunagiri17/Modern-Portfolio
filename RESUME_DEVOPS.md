@@ -35,7 +35,7 @@ Results-driven DevOps & Cloud Platform Engineer and **AWS Certified Solutions Ar
 - Constructed automated GitHub Actions CI/CD pipelines for testing, linting, and staging deployments, replacing manual deployment steps.
 - Troubleshot complex production technical incidents, resolving latency bottlenecks and increasing overall service reliability and uptime.
 
-### **Seyyone Software Solutions** | *Full Stack Developer*
+### **Seyyone Software Solutions** | *Front-End Developer → Full Stack Developer*
 *Oct 2023 – Mar 2024 | Coimbatore, Tamil Nadu*
 - Built backend services and REST APIs using Python (FastAPI).
 - Designed and optimized normalized MySQL databases, profiling complex queries, implementing indexing strategies, and guaranteeing data integrity.
