@@ -8,42 +8,46 @@ Welcome to the repository for **Arunagiri K's** professional portfolio website. 
 ## 🌟 Key Highlights & Certifications
 
 - **AWS Certified Solutions Architect – Associate (SAA-C03)**: Validated expertise in designing resilient, high-performing, secure, and cost-optimized architectures on AWS.
-- **Full-Stack Engineering Depth**: 1+ years of production experience with Python (FastAPI), React, Next.js, and MySQL, bridging application code with automated cloud infrastructure.
+- **Full-Stack Engineering Depth**: 3+ years of production experience with Python (FastAPI), React, Next.js, and MySQL, bridging application code with automated cloud infrastructure.
 - **Enterprise DevOps Toolchain**: Terraform, Docker, Kubernetes (EKS), ArgoCD, GitHub Actions, Prometheus, Grafana, Loki.
 
 ---
 
-## 📁 Repository Structure & Key Documents
+## 📁 What is where
 
-| Document | Description |
+| Path | Description |
 | :--- | :--- |
-| **[`DEVOPS_PROJECTS_ROADMAP.md`](./DEVOPS_PROJECTS_ROADMAP.md)** | **Comprehensive implementation guide** with architectural diagrams (Mermaid), Terraform code, GitHub Actions workflows, cost-optimization tips, and interview defense questions for all 4 enterprise cloud projects. |
-| **[`RESUME_DEVOPS.md`](./RESUME_DEVOPS.md)** | ATS-friendly Markdown resume refactored specifically for Cloud & DevOps Engineer roles. |
-| **[`public/resume.html`](./public/resume.html)** | Pixel-perfect, print-to-PDF ready 1-page resume matching Arunagiri's attached resume layout. |
-| **[`data/index.ts`](./data/index.ts)** | Centralized portfolio data: projects, experience, skills categories, certification credentials. |
-| **[`components/Certification.tsx`](./components/Certification.tsx)** | High-impact AWS Certified Solutions Architect credentials showcase with 4 Well-Architected Framework pillars. |
-| **[`components/RecentProjects.tsx`](./components/RecentProjects.tsx)** | Featured cloud and infrastructure projects with interactive 3D pin cards and impact metrics. |
+| [`data/index.ts`](./data/index.ts) | Projects, experience, skills and certification text |
+| [`components/`](./components) | Page sections |
+| [`public/resume.html`](./public/resume.html) | One-page resume, also saved as [`Arunagiri_K_Resume.pdf`](./public/Arunagiri_K_Resume.pdf) |
+| [`RESUME_DEVOPS.md`](./RESUME_DEVOPS.md) | Resume in Markdown |
+| [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml) | Builds and publishes the site |
+
+After changing `resume.html`, open it in a browser, print it to PDF and replace the PDF file.
 
 ---
 
-## 🚀 Featured Cloud & DevOps Projects
+## 🌐 Deployment
 
-1. **Multi-Region AWS EKS Cluster with Terraform & ArgoCD GitOps**: Multi-AZ Kubernetes cluster on AWS provisioned via modular Terraform with ArgoCD GitOps, AWS ALB Ingress, and Spot instance auto-scaling (saving 45% compute costs).
-2. **Enterprise DevSecOps Pipeline with SonarQube, Trivy & AWS ECS**: Zero-trust automated CI/CD pipeline integrating SAST, container CVE scanning, and zero-downtime blue/green deployments to AWS ECS Fargate.
-3. **Microservices Observability & Monitoring Platform**: End-to-end telemetry stack with Prometheus, Grafana, Loki, Promtail, and Alertmanager monitoring the 4 Golden Signals of SRE with MTTR < 2 minutes.
-4. **Serverless Event-Driven Data Platform & Automated Disaster Recovery**: Asynchronous event processing on AWS (API Gateway, Lambda, EventBridge, SQS FIFO, DynamoDB) with automated cross-region S3 disaster recovery (RPO < 5 min, RTO < 15 min).
+The site is a static Next.js export on **GitHub Pages** at [arunagiri.dev](https://arunagiri.dev). Every
+push to `prod` builds and publishes it with GitHub Actions.
 
-*For step-by-step blueprints, see [DEVOPS_PROJECTS_ROADMAP.md](./DEVOPS_PROJECTS_ROADMAP.md).*
+`SERVER_SETUP.md`, `docs/`, the Docker files, `Caddyfile` and `nginx/` are from an earlier self-hosted setup
+and are not used by the live site.
+
+---
+
+## 🚀 Featured Projects
+
+1. **[MedTrack](https://medtrack.arunagiri.dev)**: Live hospital equipment tracker built with Next.js, FastAPI and PostgreSQL on AWS Lambda, provisioned with Terraform and released through GitHub Actions with staging tests, manual approval and automatic API rollback ([code](https://github.com/Arunagiri17/medtrack)).
+2. **[Microservices Observability](https://github.com/Arunagiri17/cloud-microservices-observability)**: Metrics, logs, traces and alerts with Prometheus, Grafana, Loki and Jaeger. Alerts arrived in under 60 s in local drills.
+3. **[Serverless Disaster Recovery](https://github.com/Arunagiri17/aws-serverless-event-driven-dr)**: Two-region order API in Terraform, tested on a local AWS emulator with a 25 s failover.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Framework**: Next.js 14 (App Router) & React 18
-- **Styling**: Tailwind CSS & Framer Motion
-- **UI Components**: Aceternity UI, 3D Pin, Spotlight, Moving Borders, Infinite Moving Cards
-- **Icons**: React Icons (Simple Icons & FontAwesome 6)
-- **Deployment**: Vercel / AWS Amplify
+Next.js 14, React 18, TypeScript, Tailwind CSS, Framer Motion and React Icons.
 
 ---
 
@@ -68,7 +72,6 @@ npm run dev
 ## 📬 Contact & Connect
 
 - **Email**: [arunagiri1706@gmail.com](mailto:arunagiri1706@gmail.com)
-- **Phone**: +91 9843917391
 - **Location**: Tirupur / Coimbatore, Tamil Nadu, India
 - **LinkedIn**: [linkedin.com/in/arunagiri17](https://www.linkedin.com/in/arunagiri17/)
 - **GitHub**: [github.com/Arunagiri17](https://github.com/Arunagiri17)

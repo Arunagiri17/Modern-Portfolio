@@ -1,6 +1,6 @@
 import React from "react";
 import MagicButton from "./UI/MagicButton";
-import { FaLocationArrow, FaEnvelope, FaPhone, FaMapMarkerAlt, FaFileAlt } from "react-icons/fa";
+import { FaLocationArrow, FaEnvelope, FaMapMarkerAlt, FaFileAlt } from "react-icons/fa";
 import { FaGithub, FaLinkedin } from "react-icons/fa6";
 import { socialMedia } from "@/data";
 
@@ -8,11 +8,11 @@ const Footer = () => {
   return (
     <footer className="w-full mb-12 pt-16 pb-10 relative z-10" id="contact">
       <div className="flex flex-col items-center text-center">
-        <h1 className="heading lg:max-w-[55vw]">
-          Ready to elevate your <span className="text-purple">cloud reliability &amp; deployment velocity?</span>
-        </h1>
+        <h2 className="heading lg:max-w-[55vw]">
+          Open to <span className="text-purple">DevOps &amp; Cloud Engineer</span> roles
+        </h2>
         <p className="text-white-200 md:mt-6 my-4 max-w-xl text-sm md:text-base leading-relaxed">
-          I am actively seeking DevOps / Cloud Engineer opportunities. Whether you need resilient AWS architectures, zero-downtime CI/CD pipelines, or Kubernetes container orchestration, let&apos;s build together.
+          I build and run applications on AWS, from the code to the pipeline that ships it. If your team is hiring, I&apos;d like to hear from you.
         </p>
 
         {/* Contact Badges */}
@@ -20,10 +20,6 @@ const Footer = () => {
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.1]">
             <FaEnvelope className="text-purple" />
             <span>arunagiri1706@gmail.com</span>
-          </div>
-          <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.1]">
-            <FaPhone className="text-emerald-400" />
-            <span>+91 9843917391</span>
           </div>
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border border-white/[0.1]">
             <FaMapMarkerAlt className="text-rose-400" />
