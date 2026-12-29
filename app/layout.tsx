@@ -7,9 +7,9 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://arunagiri.dev"),
-  title: "Arunagiri K | DevOps & Cloud Engineer | AWS Certified Solutions Architect",
+  title: "Arunagiri K | Full Stack & Cloud Engineer | AWS Certified Solutions Architect",
   description:
-    "Portfolio of Arunagiri K — AWS Certified Solutions Architect & DevOps Platform Engineer with production full-stack background. Specializing in AWS, Terraform, Kubernetes (EKS), CI/CD, DevSecOps, and Observability.",
+    "Portfolio of Arunagiri K — Full Stack & Cloud Engineer and AWS Certified Solutions Architect – Associate. Specializing in AWS, Terraform, Kubernetes (EKS), CI/CD, DevSecOps, and Observability.",
   keywords: [
     "Arunagiri K",
     "DevOps Engineer",
@@ -25,9 +25,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Arunagiri K" }],
   openGraph: {
-    title: "Arunagiri K | DevOps & Cloud Engineer | AWS Certified Solutions Architect",
+    title: "Arunagiri K | Full Stack & Cloud Engineer | AWS Certified Solutions Architect",
     description:
-      "AWS Certified Solutions Architect & DevOps Platform Engineer with production full-stack depth. See a live full-stack project, infrastructure code, and resume.",
+      "Full Stack & Cloud Engineer and AWS Certified Solutions Architect – Associate. See a live full-stack project, infrastructure code, and resume.",
     type: "website",
     url: "/",
     images: [{ url: "/og.png", width: 1200, height: 630 }],
@@ -41,12 +41,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <body className={inter.className}>
         <ThemeProvider
           attribute="class"
-          defaultTheme="dark"
-          enableSystem
+          defaultTheme="light"
+          enableSystem={false}
           disableTransitionOnChange
         >
           {children}

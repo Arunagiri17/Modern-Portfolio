@@ -11,17 +11,17 @@ const Hero = () => {
       <div>
         <Spotlight
           className="-top-40 -left-10 md:-left-32 md:-top-20 h-screen"
-          fill="white"
+          fill="#F0ABFC"
         />
         <Spotlight
           className="-top-10 -left-full h-[80vh] w-[50vw]"
-          fill="purple"
+          fill="#8B5CF6"
         />
-        <Spotlight className="-top-28 -left-80 h-[80vh] w-[50vw]" fill="blue" />
+        <Spotlight className="-top-28 -left-80 h-[80vh] w-[50vw]" fill="#38BDF8" />
       </div>
 
-      <div className="h-screen w-full dark:bg-black-100 bg-white dark:bg-grid-white/[0.03] bg-grid-black/[0.2] flex items-center justify-center absolute top-0 left-0">
-        <div className="absolute pointer-events-none inset-0 flex items-center justify-center dark:bg-black-100 bg-white [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
+      <div className="h-screen w-full bg-background bg-grid-black/[0.05] dark:bg-grid-white/[0.03] flex items-center justify-center absolute top-0 left-0">
+        <div className="absolute pointer-events-none inset-0 flex items-center justify-center bg-background [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
       </div>
 
       <div className="flex justify-center relative mt-4 sm:mt-6 mb-12 z-10">
@@ -29,18 +29,18 @@ const Hero = () => {
 
           <a
             href="#certification"
-            className="mb-8 inline-flex items-center gap-2.5 rounded-full border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-xs font-semibold text-amber-200 transition-colors hover:border-amber-400 md:text-sm"
+            className="mb-8 inline-flex items-center gap-2.5 rounded-full border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-xs font-semibold text-warn transition-colors hover:border-amber-400 md:text-sm"
           >
             <SiAmazonaws className="text-xl text-[#FF9900]" aria-hidden />
             AWS Certified Solutions Architect – Associate
           </a>
 
           <h1 className="font-extrabold leading-tight">
-            <span className="block text-5xl text-white sm:text-6xl lg:text-8xl">Arunagiri K</span>
-            <span className="mt-3 block text-2xl text-purple sm:text-4xl lg:text-5xl">DevOps &amp; Cloud Engineer</span>
+            <span className="block text-5xl text-ink sm:text-6xl lg:text-8xl">Arunagiri K</span>
+            <span className="mt-3 block text-2xl text-purple sm:text-4xl lg:text-5xl">Full Stack &amp; Cloud Engineer</span>
           </h1>
 
-          <p className="mb-8 mt-6 max-w-2xl leading-relaxed text-neutral-300 lg:text-lg">
+          <p className="mb-8 mt-6 max-w-2xl leading-relaxed text-body lg:text-lg">
             I build applications and the AWS platforms they run on. 3+ years of full-stack work with React, Next.js, Python, FastAPI and MySQL, now focused on Terraform, containers and CI/CD.
           </p>
 
@@ -57,7 +57,7 @@ const Hero = () => {
               href="/resume.html"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-12 items-center justify-center rounded-lg border border-slate-700 bg-[linear-gradient(110deg,#000103,45%,#1e2640,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-200 transition-colors hover:text-white hover:border-slate-500 text-sm gap-2 shadow-sm"
+              className="inline-flex h-12 items-center justify-center rounded-lg border border-line-strong bg-surface px-6 font-medium text-body-strong transition-colors hover:text-ink hover:border-purple/50 text-sm gap-2 shadow-sm"
             >
               <FaFileAlt className="text-purple" />
               <span>View Resume</span>
@@ -65,22 +65,22 @@ const Hero = () => {
           </div>
 
           {/* Quick Metrics Bar */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 mt-12 pt-8 border-t border-white/[0.1] w-full max-w-4xl">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 mt-12 pt-8 border-t border-line w-full max-w-4xl">
             <div className="flex flex-col items-center justify-center text-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-white whitespace-nowrap">AWS SAA</span>
-              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Certified Architect</span>
+              <span className="text-2xl md:text-3xl font-extrabold text-ink whitespace-nowrap">AWS SAA</span>
+              <span className="text-xs text-body mt-1.5 uppercase tracking-wider whitespace-nowrap">Certified Architect</span>
             </div>
             <div className="flex flex-col items-center justify-center text-center">
               <span className="text-2xl md:text-3xl font-extrabold text-purple whitespace-nowrap">3+ Years</span>
-              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Production Exp.</span>
+              <span className="text-xs text-body mt-1.5 uppercase tracking-wider whitespace-nowrap">Production Exp.</span>
             </div>
             <div className="flex flex-col items-center justify-center text-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-white whitespace-nowrap">3</span>
-              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">Projects</span>
+              <span className="text-2xl md:text-3xl font-extrabold text-ink whitespace-nowrap">3</span>
+              <span className="text-xs text-body mt-1.5 uppercase tracking-wider whitespace-nowrap">Projects</span>
             </div>
             <div className="flex flex-col items-center justify-center text-center">
-              <span className="text-2xl md:text-3xl font-extrabold text-emerald-400 whitespace-nowrap">1 Live</span>
-              <span className="text-xs text-neutral-400 mt-1.5 uppercase tracking-wider whitespace-nowrap">App on AWS</span>
+              <span className="text-2xl md:text-3xl font-extrabold text-ok whitespace-nowrap">1 Live</span>
+              <span className="text-xs text-body mt-1.5 uppercase tracking-wider whitespace-nowrap">App on AWS</span>
             </div>
           </div>
 

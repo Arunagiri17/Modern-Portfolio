@@ -1,4 +1,5 @@
 export const navItems = [
+  { name: "Journey", link: "#journey", wideOnly: true },
   { name: "Projects", link: "#projects" },
   { name: "Certification", link: "#certification", wideOnly: true },
   { name: "Experience", link: "#experience" },
@@ -59,6 +60,66 @@ export const projects = [
   },
 ];
 
+// `scene` picks the matching illustration in components/Journey/Scenes.tsx and `color` a --c-* value in app/globals.css.
+export const journey = [
+  {
+    scene: "heartbeat",
+    label: "Biomedical",
+    color: "danger",
+    stage: "Where it began",
+    title: "I studied heartbeats before I wrote code",
+    text: "My degree is in Biomedical Engineering at KPR Institute of Engineering and Technology. I moved into software and was working as a developer before I graduated.",
+  },
+  {
+    scene: "frontend",
+    label: "Front end",
+    color: "info",
+    stage: "Front end, Seyyone Software Solutions",
+    title: "First, I built what people see",
+    text: "I started as a front-end developer, turning ideas into screens people could click, scroll and use. Then I wanted to know more.",
+  },
+  {
+    scene: "backend",
+    label: "Backend",
+    color: "purple",
+    stage: "Full stack",
+    title: "Then I went behind the screen",
+    text: "I was curious about what happened after the click, so I taught myself APIs and databases and became a full stack developer.",
+  },
+  {
+    scene: "pipeline",
+    label: "First deploy",
+    color: "ok",
+    stage: "First deployments, U2 Breakthrough Technology",
+    title: "A small task opened a big door",
+    text: "At a startup, you build it, test it and ship it. My first part in deployment was small: merge the code and check that the pipeline passed. I wanted to know what that pipeline was really doing.",
+  },
+  {
+    scene: "cloud",
+    label: "AWS",
+    color: "aws",
+    stage: "AWS Certified Solutions Architect – Associate",
+    title: "So I learned the cloud",
+    text: "I studied AWS alongside my job and earned my Solutions Architect – Associate certification. Along the way, I began managing deployments to the dev environment on my own.",
+  },
+  {
+    scene: "production",
+    label: "Production",
+    color: "danger",
+    stage: "Production",
+    title: "Production taught me the most",
+    text: "In production, real issues affect real users, so I look for evidence before I fix anything. I work the same way in dev: when a Spring Boot service restarted with no clear error, I traced it to an out-of-memory kill and resized its heap and memory limits.",
+  },
+  {
+    scene: "loop",
+    label: "Today",
+    color: "purple",
+    stage: "Today",
+    title: "Now I write the code and ship it",
+    text: "With 3 years of experience, I take applications from the first line of code to production. AI tools help me move faster, and I review and test everything before it ships.",
+  },
+] as const;
+
 export const workExperience = [
   {
     id: 1,
@@ -73,7 +134,7 @@ export const workExperience = [
   {
     id: 2,
     company: "Seyyone Software Solutions",
-    title: "Full Stack Developer",
+    title: "Front-End Developer → Full Stack Developer",
     period: "Oct 2023 - Mar 2024 | Coimbatore, Tamil Nadu",
     desc: "Built backend services and REST APIs with Python (FastAPI). Designed normalized MySQL database schemas, implemented query caching, and streamlined staging deployments.",
     skills: ["Python", "FastAPI", "MySQL", "React", "Angular", "API Security"],

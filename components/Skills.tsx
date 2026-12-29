@@ -11,7 +11,7 @@ const Skills = () => {
         <h2 className="heading">
           Technical <span className="text-purple">Skills</span>
         </h2>
-        <p className="text-white-200 text-sm md:text-base max-w-2xl mx-auto mt-3">
+        <p className="text-body text-sm md:text-base max-w-2xl mx-auto mt-3">
           What I use to build, ship and run applications.
         </p>
       </div>
@@ -26,22 +26,22 @@ const Skills = () => {
         {skillsCategories.map((cat, idx) => (
           <div
             key={idx}
-            className="p-6 rounded-2xl bg-gradient-to-b from-[#0e1233] to-[#06091e] border border-white/[0.08] hover:border-purple/40 transition-all shadow-xl flex flex-col justify-between"
+            className="p-6 rounded-2xl bg-gradient-to-b from-surface to-surface-tint border border-line hover:border-purple/40 transition-all shadow-xl flex flex-col justify-between"
           >
             <div>
-              <div className="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-white/[0.08]">
-                <h3 className="font-bold text-lg text-white">{cat.category}</h3>
+              <div className="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-line">
+                <h3 className="font-bold text-lg text-ink">{cat.category}</h3>
               </div>
 
               <div className="space-y-3.5">
                 {cat.items.map((skill, sIdx) => (
                   <div key={sIdx} className="group">
                     <div className="flex items-center justify-between mb-1">
-                      <span className="text-sm font-semibold text-neutral-100 group-hover:text-white transition-colors">
+                      <span className="text-sm font-semibold text-body-strong group-hover:text-ink transition-colors">
                         {skill.name}
                       </span>
                     </div>
-                    <p className="text-sm text-neutral-400 leading-relaxed">
+                    <p className="text-sm text-body leading-relaxed">
                       {skill.desc}
                     </p>
                   </div>
